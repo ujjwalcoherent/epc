@@ -165,7 +165,7 @@ export function GlobalKPICards() {
       absoluteGrowth: absoluteGrowthDisplay,
       growthPercentage,
       currency: selectedCurrency,
-      unit: isINR ? '' : (unit || 'Million'),
+      unit: unit || (isINR ? 'Crore' : 'Million'),
       dataTypeLabel,
       geographyLabel,
       segmentTypeLabel,
@@ -210,7 +210,7 @@ export function GlobalKPICards() {
               </p>
               <p className="text-base font-bold text-black leading-tight">
                 {kpiData.dataType === 'value' && kpiData.isINR
-                  ? `₹ ${formatIndianNumber(kpiData.marketSizeStart)}`
+                  ? `₹ ${formatIndianNumber(kpiData.marketSizeStart)} ${kpiData.unit}`
                   : kpiData.dataType === 'value'
                   ? `$ ${kpiData.marketSizeStart.toLocaleString('en-US', { minimumFractionDigits: 1, maximumFractionDigits: 1 })} ${kpiData.unit}`
                   : `${kpiData.marketSizeStart.toLocaleString('en-US', { minimumFractionDigits: 1, maximumFractionDigits: 1 })} ${kpiData.unit}`}
@@ -229,7 +229,7 @@ export function GlobalKPICards() {
               </p>
               <p className="text-base font-bold text-black leading-tight">
                 {kpiData.dataType === 'value' && kpiData.isINR
-                  ? `₹ ${formatIndianNumber(kpiData.marketSizeEnd)}`
+                  ? `₹ ${formatIndianNumber(kpiData.marketSizeEnd)} ${kpiData.unit}`
                   : kpiData.dataType === 'value'
                   ? `$ ${kpiData.marketSizeEnd.toLocaleString('en-US', { minimumFractionDigits: 1, maximumFractionDigits: 1 })} ${kpiData.unit}`
                   : `${kpiData.marketSizeEnd.toLocaleString('en-US', { minimumFractionDigits: 1, maximumFractionDigits: 1 })} ${kpiData.unit}`}
@@ -263,7 +263,7 @@ export function GlobalKPICards() {
               </p>
               <p className="text-base font-bold text-black leading-tight">
                 {kpiData.dataType === 'value' && kpiData.isINR
-                  ? `₹ ${formatIndianNumber(kpiData.absoluteGrowth)}`
+                  ? `₹ ${formatIndianNumber(kpiData.absoluteGrowth)} ${kpiData.unit}`
                   : kpiData.dataType === 'value'
                   ? `$ ${kpiData.absoluteGrowth.toLocaleString('en-US', { minimumFractionDigits: 1, maximumFractionDigits: 1 })} ${kpiData.unit}`
                   : `${kpiData.absoluteGrowth.toLocaleString('en-US', { minimumFractionDigits: 1, maximumFractionDigits: 1 })} ${kpiData.unit}`}

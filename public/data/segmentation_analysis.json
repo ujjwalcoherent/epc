@@ -1,72 +1,2212 @@
 {
-  "Global": {
-    "By Project Model": {
-      "On-Site C&I Solar EPC": {
-        "Rooftop Solar Systems for Commercial Buildings": {},
-        "Rooftop Solar Systems for Industrial Facilities": {},
-        "Ground-mounted Solar Systems": {},
-        "Carport / Canopy Solar Installations for Parking Lots": {}
-      },
-      "Off-Site C&I Solar EPC": {
-        "Open-Access Solar Systems": {},
+  "India": {
+    "By Project Type": {
+      "Off-Site Solar EPC": {
+        "Open Access Solar Projects": {},
         "Group Captive Solar Projects": {},
-        "Virtual PPA Solar Projects": {}
+        "Third-Party PPA / RESCO Solar Projects": {},
+        "Virtual PPA / Contracted Renewable Power Solutions": {}
+      },
+      "On-Site Solar EPC": {
+        "Captive Ground-Mounted Solar Systems": {},
+        "Solar Carport / Canopy Installations": {}
       }
     },
-    "By System Configuration": {
+    "By Solution Configuration": {
       "Solar-only EPC": {},
       "Solar + Storage EPC": {},
-      "Solar Hybrid EPC": {},
-      "Solar + Energy Efficiency EPC": {}
+      "Solar Hybrid EPC": {}
     },
-    "By Ownership & Financing Model": {
-      "Developer-Owned Projects": {},
-      "Customer-Owned EPC": {},
-      "Joint Venture Projects": {}
+    "By Ownership & Commercial Model": {
+      "Customer-Owned Capex Model": {},
+      "Developer-Owned Opex / PPA Model": {},
+      "Group Captive / SPV Participation Model": {},
+      "Joint Venture / Co-investment Model": {}
     },
-    "By System Size / Project Scale": {
-      "Small-Scale C&I Solar Projects (Up to 100 kW)": {},
-      "Medium-Scale C&I Solar Projects (100 kW to 1 MW)": {},
-      "Large-Scale C&I Solar Projects (1 MW to 10 MW)": {},
-      "Utility-Scale C&I Projects (Above 10 MW)": {}
+    "By Project Scale": {
+      "Small-Scale Projects (Up to 500 kW)": {},
+      "Medium-Scale Projects (500 kW to 2 MW)": {},
+      "Large-Scale Projects (2 MW to 10 MW)": {},
+      "Very Large Projects (Above 10 MW)": {}
     },
-    "By End-Use Sector": {
-      "Commercial": {
-        "Office Buildings / Corporate Offices": {},
-        "IT Parks / Business Parks": {},
-        "Hotels / Resorts / Hospitality Properties": {},
-        "Private Hospitals / Private Healthcare Facilities": {},
-        "Other Commercial Sector": {}
+    "By End-Use / Customer Segment": {
+      "Commercial & Industrial (C&I)": {
+        "Steel": {},
+        "Foundry & Forging": {},
+        "Non-Steel Metal Processing and Fabrication": {},
+        "Cement and Building Materials": {},
+        "Automotive and Auto Components": {},
+        "Chemicals and Petrochemicals": {},
+        "Pharmaceuticals and Life Sciences": {},
+        "Food and Beverage Processing": {},
+        "Data Centers": {},
+        "Warehousing, Logistics, and Cold Chain": {},
+        "Commercial Real Estate, IT Parks, and Business Parks": {},
+        "Other C&I Customers": {}
       },
-      "Industrial Manufacturing": {
-        "Automotive & Auto Component Plants": {},
-        "Chemicals & Petrochemicals Plants": {},
-        "Pharmaceutical Manufacturing Units": {},
-        "Food & Beverage Processing Plants": {},
-        "Other Industrial Manufacturing Units": {}
+      "Independent Power Producers (IPPs) / Renewable Developers": {
+        "Open Access Power Developers": {},
+        "Group Captive Power Developers": {},
+        "C&I-Focused Renewable Developers": {},
+        "Hybrid / Firm Power Developers": {},
+        "Other Renewable Developers": {}
       },
-      "Government Sector": {
-        "Government Office Buildings": {},
-        "Municipal / Civic Administration Buildings": {},
-        "Government Hospitals / Public Healthcare Facilities": {},
-        "Defense / Military Establishments": {},
-        "Metro Stations / Depots / Operational Facilities": {},
-        "Other Government / Institutional / Public Infrastructure Facilities": {}
-      },
-      "Agricultural and Agro-Industrial": {
-        "Farms / Plantations": {},
-        "Irrigation Pumping Systems": {},
-        "Cold Storage Facilities": {},
-        "Food Grain Storage / Commodity Warehousing Facilities": {},
-        "Other Agricultural and Agro-Industrial Facilities": {}
+      "PSU / Government / Public Infrastructure": {
+        "Central Public Sector Undertakings (PSUs)": {},
+        "State PSUs / State-Owned Utilities / Industrial Entities": {},
+        "Public Transit Infrastructure (Railway/Metro, etc.)": {},
+        "Defense / Strategic Establishments": {},
+        "Water, Irrigation, and Municipal Utility Bodies": {},
+        "Other Public Infrastructure Entities": {}
       }
     },
     "By Region": {
-      "India": {
-        "North India": {},
-        "East India": {},
-        "South India": {},
-        "West India": {}
+      "North India": {
+        "Rajasthan": {},
+        "Uttar Pradesh": {},
+        "Haryana": {},
+        "Delhi NCR": {},
+        "Punjab": {},
+        "Rest of North India": {}
+      },
+      "East India": {
+        "Odisha": {},
+        "West Bengal": {},
+        "Jharkhand": {},
+        "Bihar": {},
+        "Rest of East India": {}
+      },
+      "South India": {
+        "Karnataka": {},
+        "Tamil Nadu": {},
+        "Telangana": {},
+        "Andhra Pradesh": {},
+        "Kerala": {},
+        "Rest of South India": {}
+      },
+      "West India": {
+        "Maharashtra": {},
+        "Gujarat": {},
+        "Madhya Pradesh": {},
+        "Chhattisgarh": {},
+        "Goa": {},
+        "Rest of West India": {}
+      },
+      "North-East India": {
+        "Assam": {},
+        "Sikkim": {},
+        "Tripura": {},
+        "Meghalaya": {},
+        "Arunachal Pradesh": {},
+        "Rest of North-East India": {}
+      }
+    }
+  },
+  "North India": {
+    "By Project Type": {
+      "Off-Site Solar EPC": {
+        "Open Access Solar Projects": {},
+        "Group Captive Solar Projects": {},
+        "Third-Party PPA / RESCO Solar Projects": {},
+        "Virtual PPA / Contracted Renewable Power Solutions": {}
+      },
+      "On-Site Solar EPC": {
+        "Captive Ground-Mounted Solar Systems": {},
+        "Solar Carport / Canopy Installations": {}
+      }
+    },
+    "By Solution Configuration": {
+      "Solar-only EPC": {},
+      "Solar + Storage EPC": {},
+      "Solar Hybrid EPC": {}
+    },
+    "By Ownership & Commercial Model": {
+      "Customer-Owned Capex Model": {},
+      "Developer-Owned Opex / PPA Model": {},
+      "Group Captive / SPV Participation Model": {},
+      "Joint Venture / Co-investment Model": {}
+    },
+    "By Project Scale": {
+      "Small-Scale Projects (Up to 500 kW)": {},
+      "Medium-Scale Projects (500 kW to 2 MW)": {},
+      "Large-Scale Projects (2 MW to 10 MW)": {},
+      "Very Large Projects (Above 10 MW)": {}
+    },
+    "By End-Use / Customer Segment": {
+      "Commercial & Industrial (C&I)": {
+        "Steel": {},
+        "Foundry & Forging": {},
+        "Non-Steel Metal Processing and Fabrication": {},
+        "Cement and Building Materials": {},
+        "Automotive and Auto Components": {},
+        "Chemicals and Petrochemicals": {},
+        "Pharmaceuticals and Life Sciences": {},
+        "Food and Beverage Processing": {},
+        "Data Centers": {},
+        "Warehousing, Logistics, and Cold Chain": {},
+        "Commercial Real Estate, IT Parks, and Business Parks": {},
+        "Other C&I Customers": {}
+      },
+      "Independent Power Producers (IPPs) / Renewable Developers": {
+        "Open Access Power Developers": {},
+        "Group Captive Power Developers": {},
+        "C&I-Focused Renewable Developers": {},
+        "Hybrid / Firm Power Developers": {},
+        "Other Renewable Developers": {}
+      },
+      "PSU / Government / Public Infrastructure": {
+        "Central Public Sector Undertakings (PSUs)": {},
+        "State PSUs / State-Owned Utilities / Industrial Entities": {},
+        "Public Transit Infrastructure (Railway/Metro, etc.)": {},
+        "Defense / Strategic Establishments": {},
+        "Water, Irrigation, and Municipal Utility Bodies": {},
+        "Other Public Infrastructure Entities": {}
+      }
+    }
+  },
+  "East India": {
+    "By Project Type": {
+      "Off-Site Solar EPC": {
+        "Open Access Solar Projects": {},
+        "Group Captive Solar Projects": {},
+        "Third-Party PPA / RESCO Solar Projects": {},
+        "Virtual PPA / Contracted Renewable Power Solutions": {}
+      },
+      "On-Site Solar EPC": {
+        "Captive Ground-Mounted Solar Systems": {},
+        "Solar Carport / Canopy Installations": {}
+      }
+    },
+    "By Solution Configuration": {
+      "Solar-only EPC": {},
+      "Solar + Storage EPC": {},
+      "Solar Hybrid EPC": {}
+    },
+    "By Ownership & Commercial Model": {
+      "Customer-Owned Capex Model": {},
+      "Developer-Owned Opex / PPA Model": {},
+      "Group Captive / SPV Participation Model": {},
+      "Joint Venture / Co-investment Model": {}
+    },
+    "By Project Scale": {
+      "Small-Scale Projects (Up to 500 kW)": {},
+      "Medium-Scale Projects (500 kW to 2 MW)": {},
+      "Large-Scale Projects (2 MW to 10 MW)": {},
+      "Very Large Projects (Above 10 MW)": {}
+    },
+    "By End-Use / Customer Segment": {
+      "Commercial & Industrial (C&I)": {
+        "Steel": {},
+        "Foundry & Forging": {},
+        "Non-Steel Metal Processing and Fabrication": {},
+        "Cement and Building Materials": {},
+        "Automotive and Auto Components": {},
+        "Chemicals and Petrochemicals": {},
+        "Pharmaceuticals and Life Sciences": {},
+        "Food and Beverage Processing": {},
+        "Data Centers": {},
+        "Warehousing, Logistics, and Cold Chain": {},
+        "Commercial Real Estate, IT Parks, and Business Parks": {},
+        "Other C&I Customers": {}
+      },
+      "Independent Power Producers (IPPs) / Renewable Developers": {
+        "Open Access Power Developers": {},
+        "Group Captive Power Developers": {},
+        "C&I-Focused Renewable Developers": {},
+        "Hybrid / Firm Power Developers": {},
+        "Other Renewable Developers": {}
+      },
+      "PSU / Government / Public Infrastructure": {
+        "Central Public Sector Undertakings (PSUs)": {},
+        "State PSUs / State-Owned Utilities / Industrial Entities": {},
+        "Public Transit Infrastructure (Railway/Metro, etc.)": {},
+        "Defense / Strategic Establishments": {},
+        "Water, Irrigation, and Municipal Utility Bodies": {},
+        "Other Public Infrastructure Entities": {}
+      }
+    }
+  },
+  "South India": {
+    "By Project Type": {
+      "Off-Site Solar EPC": {
+        "Open Access Solar Projects": {},
+        "Group Captive Solar Projects": {},
+        "Third-Party PPA / RESCO Solar Projects": {},
+        "Virtual PPA / Contracted Renewable Power Solutions": {}
+      },
+      "On-Site Solar EPC": {
+        "Captive Ground-Mounted Solar Systems": {},
+        "Solar Carport / Canopy Installations": {}
+      }
+    },
+    "By Solution Configuration": {
+      "Solar-only EPC": {},
+      "Solar + Storage EPC": {},
+      "Solar Hybrid EPC": {}
+    },
+    "By Ownership & Commercial Model": {
+      "Customer-Owned Capex Model": {},
+      "Developer-Owned Opex / PPA Model": {},
+      "Group Captive / SPV Participation Model": {},
+      "Joint Venture / Co-investment Model": {}
+    },
+    "By Project Scale": {
+      "Small-Scale Projects (Up to 500 kW)": {},
+      "Medium-Scale Projects (500 kW to 2 MW)": {},
+      "Large-Scale Projects (2 MW to 10 MW)": {},
+      "Very Large Projects (Above 10 MW)": {}
+    },
+    "By End-Use / Customer Segment": {
+      "Commercial & Industrial (C&I)": {
+        "Steel": {},
+        "Foundry & Forging": {},
+        "Non-Steel Metal Processing and Fabrication": {},
+        "Cement and Building Materials": {},
+        "Automotive and Auto Components": {},
+        "Chemicals and Petrochemicals": {},
+        "Pharmaceuticals and Life Sciences": {},
+        "Food and Beverage Processing": {},
+        "Data Centers": {},
+        "Warehousing, Logistics, and Cold Chain": {},
+        "Commercial Real Estate, IT Parks, and Business Parks": {},
+        "Other C&I Customers": {}
+      },
+      "Independent Power Producers (IPPs) / Renewable Developers": {
+        "Open Access Power Developers": {},
+        "Group Captive Power Developers": {},
+        "C&I-Focused Renewable Developers": {},
+        "Hybrid / Firm Power Developers": {},
+        "Other Renewable Developers": {}
+      },
+      "PSU / Government / Public Infrastructure": {
+        "Central Public Sector Undertakings (PSUs)": {},
+        "State PSUs / State-Owned Utilities / Industrial Entities": {},
+        "Public Transit Infrastructure (Railway/Metro, etc.)": {},
+        "Defense / Strategic Establishments": {},
+        "Water, Irrigation, and Municipal Utility Bodies": {},
+        "Other Public Infrastructure Entities": {}
+      }
+    }
+  },
+  "West India": {
+    "By Project Type": {
+      "Off-Site Solar EPC": {
+        "Open Access Solar Projects": {},
+        "Group Captive Solar Projects": {},
+        "Third-Party PPA / RESCO Solar Projects": {},
+        "Virtual PPA / Contracted Renewable Power Solutions": {}
+      },
+      "On-Site Solar EPC": {
+        "Captive Ground-Mounted Solar Systems": {},
+        "Solar Carport / Canopy Installations": {}
+      }
+    },
+    "By Solution Configuration": {
+      "Solar-only EPC": {},
+      "Solar + Storage EPC": {},
+      "Solar Hybrid EPC": {}
+    },
+    "By Ownership & Commercial Model": {
+      "Customer-Owned Capex Model": {},
+      "Developer-Owned Opex / PPA Model": {},
+      "Group Captive / SPV Participation Model": {},
+      "Joint Venture / Co-investment Model": {}
+    },
+    "By Project Scale": {
+      "Small-Scale Projects (Up to 500 kW)": {},
+      "Medium-Scale Projects (500 kW to 2 MW)": {},
+      "Large-Scale Projects (2 MW to 10 MW)": {},
+      "Very Large Projects (Above 10 MW)": {}
+    },
+    "By End-Use / Customer Segment": {
+      "Commercial & Industrial (C&I)": {
+        "Steel": {},
+        "Foundry & Forging": {},
+        "Non-Steel Metal Processing and Fabrication": {},
+        "Cement and Building Materials": {},
+        "Automotive and Auto Components": {},
+        "Chemicals and Petrochemicals": {},
+        "Pharmaceuticals and Life Sciences": {},
+        "Food and Beverage Processing": {},
+        "Data Centers": {},
+        "Warehousing, Logistics, and Cold Chain": {},
+        "Commercial Real Estate, IT Parks, and Business Parks": {},
+        "Other C&I Customers": {}
+      },
+      "Independent Power Producers (IPPs) / Renewable Developers": {
+        "Open Access Power Developers": {},
+        "Group Captive Power Developers": {},
+        "C&I-Focused Renewable Developers": {},
+        "Hybrid / Firm Power Developers": {},
+        "Other Renewable Developers": {}
+      },
+      "PSU / Government / Public Infrastructure": {
+        "Central Public Sector Undertakings (PSUs)": {},
+        "State PSUs / State-Owned Utilities / Industrial Entities": {},
+        "Public Transit Infrastructure (Railway/Metro, etc.)": {},
+        "Defense / Strategic Establishments": {},
+        "Water, Irrigation, and Municipal Utility Bodies": {},
+        "Other Public Infrastructure Entities": {}
+      }
+    }
+  },
+  "North-East India": {
+    "By Project Type": {
+      "Off-Site Solar EPC": {
+        "Open Access Solar Projects": {},
+        "Group Captive Solar Projects": {},
+        "Third-Party PPA / RESCO Solar Projects": {},
+        "Virtual PPA / Contracted Renewable Power Solutions": {}
+      },
+      "On-Site Solar EPC": {
+        "Captive Ground-Mounted Solar Systems": {},
+        "Solar Carport / Canopy Installations": {}
+      }
+    },
+    "By Solution Configuration": {
+      "Solar-only EPC": {},
+      "Solar + Storage EPC": {},
+      "Solar Hybrid EPC": {}
+    },
+    "By Ownership & Commercial Model": {
+      "Customer-Owned Capex Model": {},
+      "Developer-Owned Opex / PPA Model": {},
+      "Group Captive / SPV Participation Model": {},
+      "Joint Venture / Co-investment Model": {}
+    },
+    "By Project Scale": {
+      "Small-Scale Projects (Up to 500 kW)": {},
+      "Medium-Scale Projects (500 kW to 2 MW)": {},
+      "Large-Scale Projects (2 MW to 10 MW)": {},
+      "Very Large Projects (Above 10 MW)": {}
+    },
+    "By End-Use / Customer Segment": {
+      "Commercial & Industrial (C&I)": {
+        "Steel": {},
+        "Foundry & Forging": {},
+        "Non-Steel Metal Processing and Fabrication": {},
+        "Cement and Building Materials": {},
+        "Automotive and Auto Components": {},
+        "Chemicals and Petrochemicals": {},
+        "Pharmaceuticals and Life Sciences": {},
+        "Food and Beverage Processing": {},
+        "Data Centers": {},
+        "Warehousing, Logistics, and Cold Chain": {},
+        "Commercial Real Estate, IT Parks, and Business Parks": {},
+        "Other C&I Customers": {}
+      },
+      "Independent Power Producers (IPPs) / Renewable Developers": {
+        "Open Access Power Developers": {},
+        "Group Captive Power Developers": {},
+        "C&I-Focused Renewable Developers": {},
+        "Hybrid / Firm Power Developers": {},
+        "Other Renewable Developers": {}
+      },
+      "PSU / Government / Public Infrastructure": {
+        "Central Public Sector Undertakings (PSUs)": {},
+        "State PSUs / State-Owned Utilities / Industrial Entities": {},
+        "Public Transit Infrastructure (Railway/Metro, etc.)": {},
+        "Defense / Strategic Establishments": {},
+        "Water, Irrigation, and Municipal Utility Bodies": {},
+        "Other Public Infrastructure Entities": {}
+      }
+    }
+  },
+  "Rajasthan": {
+    "By Project Type": {
+      "Off-Site Solar EPC": {
+        "Open Access Solar Projects": {},
+        "Group Captive Solar Projects": {},
+        "Third-Party PPA / RESCO Solar Projects": {},
+        "Virtual PPA / Contracted Renewable Power Solutions": {}
+      },
+      "On-Site Solar EPC": {
+        "Captive Ground-Mounted Solar Systems": {},
+        "Solar Carport / Canopy Installations": {}
+      }
+    },
+    "By Solution Configuration": {
+      "Solar-only EPC": {},
+      "Solar + Storage EPC": {},
+      "Solar Hybrid EPC": {}
+    },
+    "By Ownership & Commercial Model": {
+      "Customer-Owned Capex Model": {},
+      "Developer-Owned Opex / PPA Model": {},
+      "Group Captive / SPV Participation Model": {},
+      "Joint Venture / Co-investment Model": {}
+    },
+    "By Project Scale": {
+      "Small-Scale Projects (Up to 500 kW)": {},
+      "Medium-Scale Projects (500 kW to 2 MW)": {},
+      "Large-Scale Projects (2 MW to 10 MW)": {},
+      "Very Large Projects (Above 10 MW)": {}
+    },
+    "By End-Use / Customer Segment": {
+      "Commercial & Industrial (C&I)": {
+        "Steel": {},
+        "Foundry & Forging": {},
+        "Non-Steel Metal Processing and Fabrication": {},
+        "Cement and Building Materials": {},
+        "Automotive and Auto Components": {},
+        "Chemicals and Petrochemicals": {},
+        "Pharmaceuticals and Life Sciences": {},
+        "Food and Beverage Processing": {},
+        "Data Centers": {},
+        "Warehousing, Logistics, and Cold Chain": {},
+        "Commercial Real Estate, IT Parks, and Business Parks": {},
+        "Other C&I Customers": {}
+      },
+      "Independent Power Producers (IPPs) / Renewable Developers": {
+        "Open Access Power Developers": {},
+        "Group Captive Power Developers": {},
+        "C&I-Focused Renewable Developers": {},
+        "Hybrid / Firm Power Developers": {},
+        "Other Renewable Developers": {}
+      },
+      "PSU / Government / Public Infrastructure": {
+        "Central Public Sector Undertakings (PSUs)": {},
+        "State PSUs / State-Owned Utilities / Industrial Entities": {},
+        "Public Transit Infrastructure (Railway/Metro, etc.)": {},
+        "Defense / Strategic Establishments": {},
+        "Water, Irrigation, and Municipal Utility Bodies": {},
+        "Other Public Infrastructure Entities": {}
+      }
+    }
+  },
+  "Uttar Pradesh": {
+    "By Project Type": {
+      "Off-Site Solar EPC": {
+        "Open Access Solar Projects": {},
+        "Group Captive Solar Projects": {},
+        "Third-Party PPA / RESCO Solar Projects": {},
+        "Virtual PPA / Contracted Renewable Power Solutions": {}
+      },
+      "On-Site Solar EPC": {
+        "Captive Ground-Mounted Solar Systems": {},
+        "Solar Carport / Canopy Installations": {}
+      }
+    },
+    "By Solution Configuration": {
+      "Solar-only EPC": {},
+      "Solar + Storage EPC": {},
+      "Solar Hybrid EPC": {}
+    },
+    "By Ownership & Commercial Model": {
+      "Customer-Owned Capex Model": {},
+      "Developer-Owned Opex / PPA Model": {},
+      "Group Captive / SPV Participation Model": {},
+      "Joint Venture / Co-investment Model": {}
+    },
+    "By Project Scale": {
+      "Small-Scale Projects (Up to 500 kW)": {},
+      "Medium-Scale Projects (500 kW to 2 MW)": {},
+      "Large-Scale Projects (2 MW to 10 MW)": {},
+      "Very Large Projects (Above 10 MW)": {}
+    },
+    "By End-Use / Customer Segment": {
+      "Commercial & Industrial (C&I)": {
+        "Steel": {},
+        "Foundry & Forging": {},
+        "Non-Steel Metal Processing and Fabrication": {},
+        "Cement and Building Materials": {},
+        "Automotive and Auto Components": {},
+        "Chemicals and Petrochemicals": {},
+        "Pharmaceuticals and Life Sciences": {},
+        "Food and Beverage Processing": {},
+        "Data Centers": {},
+        "Warehousing, Logistics, and Cold Chain": {},
+        "Commercial Real Estate, IT Parks, and Business Parks": {},
+        "Other C&I Customers": {}
+      },
+      "Independent Power Producers (IPPs) / Renewable Developers": {
+        "Open Access Power Developers": {},
+        "Group Captive Power Developers": {},
+        "C&I-Focused Renewable Developers": {},
+        "Hybrid / Firm Power Developers": {},
+        "Other Renewable Developers": {}
+      },
+      "PSU / Government / Public Infrastructure": {
+        "Central Public Sector Undertakings (PSUs)": {},
+        "State PSUs / State-Owned Utilities / Industrial Entities": {},
+        "Public Transit Infrastructure (Railway/Metro, etc.)": {},
+        "Defense / Strategic Establishments": {},
+        "Water, Irrigation, and Municipal Utility Bodies": {},
+        "Other Public Infrastructure Entities": {}
+      }
+    }
+  },
+  "Haryana": {
+    "By Project Type": {
+      "Off-Site Solar EPC": {
+        "Open Access Solar Projects": {},
+        "Group Captive Solar Projects": {},
+        "Third-Party PPA / RESCO Solar Projects": {},
+        "Virtual PPA / Contracted Renewable Power Solutions": {}
+      },
+      "On-Site Solar EPC": {
+        "Captive Ground-Mounted Solar Systems": {},
+        "Solar Carport / Canopy Installations": {}
+      }
+    },
+    "By Solution Configuration": {
+      "Solar-only EPC": {},
+      "Solar + Storage EPC": {},
+      "Solar Hybrid EPC": {}
+    },
+    "By Ownership & Commercial Model": {
+      "Customer-Owned Capex Model": {},
+      "Developer-Owned Opex / PPA Model": {},
+      "Group Captive / SPV Participation Model": {},
+      "Joint Venture / Co-investment Model": {}
+    },
+    "By Project Scale": {
+      "Small-Scale Projects (Up to 500 kW)": {},
+      "Medium-Scale Projects (500 kW to 2 MW)": {},
+      "Large-Scale Projects (2 MW to 10 MW)": {},
+      "Very Large Projects (Above 10 MW)": {}
+    },
+    "By End-Use / Customer Segment": {
+      "Commercial & Industrial (C&I)": {
+        "Steel": {},
+        "Foundry & Forging": {},
+        "Non-Steel Metal Processing and Fabrication": {},
+        "Cement and Building Materials": {},
+        "Automotive and Auto Components": {},
+        "Chemicals and Petrochemicals": {},
+        "Pharmaceuticals and Life Sciences": {},
+        "Food and Beverage Processing": {},
+        "Data Centers": {},
+        "Warehousing, Logistics, and Cold Chain": {},
+        "Commercial Real Estate, IT Parks, and Business Parks": {},
+        "Other C&I Customers": {}
+      },
+      "Independent Power Producers (IPPs) / Renewable Developers": {
+        "Open Access Power Developers": {},
+        "Group Captive Power Developers": {},
+        "C&I-Focused Renewable Developers": {},
+        "Hybrid / Firm Power Developers": {},
+        "Other Renewable Developers": {}
+      },
+      "PSU / Government / Public Infrastructure": {
+        "Central Public Sector Undertakings (PSUs)": {},
+        "State PSUs / State-Owned Utilities / Industrial Entities": {},
+        "Public Transit Infrastructure (Railway/Metro, etc.)": {},
+        "Defense / Strategic Establishments": {},
+        "Water, Irrigation, and Municipal Utility Bodies": {},
+        "Other Public Infrastructure Entities": {}
+      }
+    }
+  },
+  "Delhi NCR": {
+    "By Project Type": {
+      "Off-Site Solar EPC": {
+        "Open Access Solar Projects": {},
+        "Group Captive Solar Projects": {},
+        "Third-Party PPA / RESCO Solar Projects": {},
+        "Virtual PPA / Contracted Renewable Power Solutions": {}
+      },
+      "On-Site Solar EPC": {
+        "Captive Ground-Mounted Solar Systems": {},
+        "Solar Carport / Canopy Installations": {}
+      }
+    },
+    "By Solution Configuration": {
+      "Solar-only EPC": {},
+      "Solar + Storage EPC": {},
+      "Solar Hybrid EPC": {}
+    },
+    "By Ownership & Commercial Model": {
+      "Customer-Owned Capex Model": {},
+      "Developer-Owned Opex / PPA Model": {},
+      "Group Captive / SPV Participation Model": {},
+      "Joint Venture / Co-investment Model": {}
+    },
+    "By Project Scale": {
+      "Small-Scale Projects (Up to 500 kW)": {},
+      "Medium-Scale Projects (500 kW to 2 MW)": {},
+      "Large-Scale Projects (2 MW to 10 MW)": {},
+      "Very Large Projects (Above 10 MW)": {}
+    },
+    "By End-Use / Customer Segment": {
+      "Commercial & Industrial (C&I)": {
+        "Steel": {},
+        "Foundry & Forging": {},
+        "Non-Steel Metal Processing and Fabrication": {},
+        "Cement and Building Materials": {},
+        "Automotive and Auto Components": {},
+        "Chemicals and Petrochemicals": {},
+        "Pharmaceuticals and Life Sciences": {},
+        "Food and Beverage Processing": {},
+        "Data Centers": {},
+        "Warehousing, Logistics, and Cold Chain": {},
+        "Commercial Real Estate, IT Parks, and Business Parks": {},
+        "Other C&I Customers": {}
+      },
+      "Independent Power Producers (IPPs) / Renewable Developers": {
+        "Open Access Power Developers": {},
+        "Group Captive Power Developers": {},
+        "C&I-Focused Renewable Developers": {},
+        "Hybrid / Firm Power Developers": {},
+        "Other Renewable Developers": {}
+      },
+      "PSU / Government / Public Infrastructure": {
+        "Central Public Sector Undertakings (PSUs)": {},
+        "State PSUs / State-Owned Utilities / Industrial Entities": {},
+        "Public Transit Infrastructure (Railway/Metro, etc.)": {},
+        "Defense / Strategic Establishments": {},
+        "Water, Irrigation, and Municipal Utility Bodies": {},
+        "Other Public Infrastructure Entities": {}
+      }
+    }
+  },
+  "Punjab": {
+    "By Project Type": {
+      "Off-Site Solar EPC": {
+        "Open Access Solar Projects": {},
+        "Group Captive Solar Projects": {},
+        "Third-Party PPA / RESCO Solar Projects": {},
+        "Virtual PPA / Contracted Renewable Power Solutions": {}
+      },
+      "On-Site Solar EPC": {
+        "Captive Ground-Mounted Solar Systems": {},
+        "Solar Carport / Canopy Installations": {}
+      }
+    },
+    "By Solution Configuration": {
+      "Solar-only EPC": {},
+      "Solar + Storage EPC": {},
+      "Solar Hybrid EPC": {}
+    },
+    "By Ownership & Commercial Model": {
+      "Customer-Owned Capex Model": {},
+      "Developer-Owned Opex / PPA Model": {},
+      "Group Captive / SPV Participation Model": {},
+      "Joint Venture / Co-investment Model": {}
+    },
+    "By Project Scale": {
+      "Small-Scale Projects (Up to 500 kW)": {},
+      "Medium-Scale Projects (500 kW to 2 MW)": {},
+      "Large-Scale Projects (2 MW to 10 MW)": {},
+      "Very Large Projects (Above 10 MW)": {}
+    },
+    "By End-Use / Customer Segment": {
+      "Commercial & Industrial (C&I)": {
+        "Steel": {},
+        "Foundry & Forging": {},
+        "Non-Steel Metal Processing and Fabrication": {},
+        "Cement and Building Materials": {},
+        "Automotive and Auto Components": {},
+        "Chemicals and Petrochemicals": {},
+        "Pharmaceuticals and Life Sciences": {},
+        "Food and Beverage Processing": {},
+        "Data Centers": {},
+        "Warehousing, Logistics, and Cold Chain": {},
+        "Commercial Real Estate, IT Parks, and Business Parks": {},
+        "Other C&I Customers": {}
+      },
+      "Independent Power Producers (IPPs) / Renewable Developers": {
+        "Open Access Power Developers": {},
+        "Group Captive Power Developers": {},
+        "C&I-Focused Renewable Developers": {},
+        "Hybrid / Firm Power Developers": {},
+        "Other Renewable Developers": {}
+      },
+      "PSU / Government / Public Infrastructure": {
+        "Central Public Sector Undertakings (PSUs)": {},
+        "State PSUs / State-Owned Utilities / Industrial Entities": {},
+        "Public Transit Infrastructure (Railway/Metro, etc.)": {},
+        "Defense / Strategic Establishments": {},
+        "Water, Irrigation, and Municipal Utility Bodies": {},
+        "Other Public Infrastructure Entities": {}
+      }
+    }
+  },
+  "Rest of North India": {
+    "By Project Type": {
+      "Off-Site Solar EPC": {
+        "Open Access Solar Projects": {},
+        "Group Captive Solar Projects": {},
+        "Third-Party PPA / RESCO Solar Projects": {},
+        "Virtual PPA / Contracted Renewable Power Solutions": {}
+      },
+      "On-Site Solar EPC": {
+        "Captive Ground-Mounted Solar Systems": {},
+        "Solar Carport / Canopy Installations": {}
+      }
+    },
+    "By Solution Configuration": {
+      "Solar-only EPC": {},
+      "Solar + Storage EPC": {},
+      "Solar Hybrid EPC": {}
+    },
+    "By Ownership & Commercial Model": {
+      "Customer-Owned Capex Model": {},
+      "Developer-Owned Opex / PPA Model": {},
+      "Group Captive / SPV Participation Model": {},
+      "Joint Venture / Co-investment Model": {}
+    },
+    "By Project Scale": {
+      "Small-Scale Projects (Up to 500 kW)": {},
+      "Medium-Scale Projects (500 kW to 2 MW)": {},
+      "Large-Scale Projects (2 MW to 10 MW)": {},
+      "Very Large Projects (Above 10 MW)": {}
+    },
+    "By End-Use / Customer Segment": {
+      "Commercial & Industrial (C&I)": {
+        "Steel": {},
+        "Foundry & Forging": {},
+        "Non-Steel Metal Processing and Fabrication": {},
+        "Cement and Building Materials": {},
+        "Automotive and Auto Components": {},
+        "Chemicals and Petrochemicals": {},
+        "Pharmaceuticals and Life Sciences": {},
+        "Food and Beverage Processing": {},
+        "Data Centers": {},
+        "Warehousing, Logistics, and Cold Chain": {},
+        "Commercial Real Estate, IT Parks, and Business Parks": {},
+        "Other C&I Customers": {}
+      },
+      "Independent Power Producers (IPPs) / Renewable Developers": {
+        "Open Access Power Developers": {},
+        "Group Captive Power Developers": {},
+        "C&I-Focused Renewable Developers": {},
+        "Hybrid / Firm Power Developers": {},
+        "Other Renewable Developers": {}
+      },
+      "PSU / Government / Public Infrastructure": {
+        "Central Public Sector Undertakings (PSUs)": {},
+        "State PSUs / State-Owned Utilities / Industrial Entities": {},
+        "Public Transit Infrastructure (Railway/Metro, etc.)": {},
+        "Defense / Strategic Establishments": {},
+        "Water, Irrigation, and Municipal Utility Bodies": {},
+        "Other Public Infrastructure Entities": {}
+      }
+    }
+  },
+  "Odisha": {
+    "By Project Type": {
+      "Off-Site Solar EPC": {
+        "Open Access Solar Projects": {},
+        "Group Captive Solar Projects": {},
+        "Third-Party PPA / RESCO Solar Projects": {},
+        "Virtual PPA / Contracted Renewable Power Solutions": {}
+      },
+      "On-Site Solar EPC": {
+        "Captive Ground-Mounted Solar Systems": {},
+        "Solar Carport / Canopy Installations": {}
+      }
+    },
+    "By Solution Configuration": {
+      "Solar-only EPC": {},
+      "Solar + Storage EPC": {},
+      "Solar Hybrid EPC": {}
+    },
+    "By Ownership & Commercial Model": {
+      "Customer-Owned Capex Model": {},
+      "Developer-Owned Opex / PPA Model": {},
+      "Group Captive / SPV Participation Model": {},
+      "Joint Venture / Co-investment Model": {}
+    },
+    "By Project Scale": {
+      "Small-Scale Projects (Up to 500 kW)": {},
+      "Medium-Scale Projects (500 kW to 2 MW)": {},
+      "Large-Scale Projects (2 MW to 10 MW)": {},
+      "Very Large Projects (Above 10 MW)": {}
+    },
+    "By End-Use / Customer Segment": {
+      "Commercial & Industrial (C&I)": {
+        "Steel": {},
+        "Foundry & Forging": {},
+        "Non-Steel Metal Processing and Fabrication": {},
+        "Cement and Building Materials": {},
+        "Automotive and Auto Components": {},
+        "Chemicals and Petrochemicals": {},
+        "Pharmaceuticals and Life Sciences": {},
+        "Food and Beverage Processing": {},
+        "Data Centers": {},
+        "Warehousing, Logistics, and Cold Chain": {},
+        "Commercial Real Estate, IT Parks, and Business Parks": {},
+        "Other C&I Customers": {}
+      },
+      "Independent Power Producers (IPPs) / Renewable Developers": {
+        "Open Access Power Developers": {},
+        "Group Captive Power Developers": {},
+        "C&I-Focused Renewable Developers": {},
+        "Hybrid / Firm Power Developers": {},
+        "Other Renewable Developers": {}
+      },
+      "PSU / Government / Public Infrastructure": {
+        "Central Public Sector Undertakings (PSUs)": {},
+        "State PSUs / State-Owned Utilities / Industrial Entities": {},
+        "Public Transit Infrastructure (Railway/Metro, etc.)": {},
+        "Defense / Strategic Establishments": {},
+        "Water, Irrigation, and Municipal Utility Bodies": {},
+        "Other Public Infrastructure Entities": {}
+      }
+    }
+  },
+  "West Bengal": {
+    "By Project Type": {
+      "Off-Site Solar EPC": {
+        "Open Access Solar Projects": {},
+        "Group Captive Solar Projects": {},
+        "Third-Party PPA / RESCO Solar Projects": {},
+        "Virtual PPA / Contracted Renewable Power Solutions": {}
+      },
+      "On-Site Solar EPC": {
+        "Captive Ground-Mounted Solar Systems": {},
+        "Solar Carport / Canopy Installations": {}
+      }
+    },
+    "By Solution Configuration": {
+      "Solar-only EPC": {},
+      "Solar + Storage EPC": {},
+      "Solar Hybrid EPC": {}
+    },
+    "By Ownership & Commercial Model": {
+      "Customer-Owned Capex Model": {},
+      "Developer-Owned Opex / PPA Model": {},
+      "Group Captive / SPV Participation Model": {},
+      "Joint Venture / Co-investment Model": {}
+    },
+    "By Project Scale": {
+      "Small-Scale Projects (Up to 500 kW)": {},
+      "Medium-Scale Projects (500 kW to 2 MW)": {},
+      "Large-Scale Projects (2 MW to 10 MW)": {},
+      "Very Large Projects (Above 10 MW)": {}
+    },
+    "By End-Use / Customer Segment": {
+      "Commercial & Industrial (C&I)": {
+        "Steel": {},
+        "Foundry & Forging": {},
+        "Non-Steel Metal Processing and Fabrication": {},
+        "Cement and Building Materials": {},
+        "Automotive and Auto Components": {},
+        "Chemicals and Petrochemicals": {},
+        "Pharmaceuticals and Life Sciences": {},
+        "Food and Beverage Processing": {},
+        "Data Centers": {},
+        "Warehousing, Logistics, and Cold Chain": {},
+        "Commercial Real Estate, IT Parks, and Business Parks": {},
+        "Other C&I Customers": {}
+      },
+      "Independent Power Producers (IPPs) / Renewable Developers": {
+        "Open Access Power Developers": {},
+        "Group Captive Power Developers": {},
+        "C&I-Focused Renewable Developers": {},
+        "Hybrid / Firm Power Developers": {},
+        "Other Renewable Developers": {}
+      },
+      "PSU / Government / Public Infrastructure": {
+        "Central Public Sector Undertakings (PSUs)": {},
+        "State PSUs / State-Owned Utilities / Industrial Entities": {},
+        "Public Transit Infrastructure (Railway/Metro, etc.)": {},
+        "Defense / Strategic Establishments": {},
+        "Water, Irrigation, and Municipal Utility Bodies": {},
+        "Other Public Infrastructure Entities": {}
+      }
+    }
+  },
+  "Jharkhand": {
+    "By Project Type": {
+      "Off-Site Solar EPC": {
+        "Open Access Solar Projects": {},
+        "Group Captive Solar Projects": {},
+        "Third-Party PPA / RESCO Solar Projects": {},
+        "Virtual PPA / Contracted Renewable Power Solutions": {}
+      },
+      "On-Site Solar EPC": {
+        "Captive Ground-Mounted Solar Systems": {},
+        "Solar Carport / Canopy Installations": {}
+      }
+    },
+    "By Solution Configuration": {
+      "Solar-only EPC": {},
+      "Solar + Storage EPC": {},
+      "Solar Hybrid EPC": {}
+    },
+    "By Ownership & Commercial Model": {
+      "Customer-Owned Capex Model": {},
+      "Developer-Owned Opex / PPA Model": {},
+      "Group Captive / SPV Participation Model": {},
+      "Joint Venture / Co-investment Model": {}
+    },
+    "By Project Scale": {
+      "Small-Scale Projects (Up to 500 kW)": {},
+      "Medium-Scale Projects (500 kW to 2 MW)": {},
+      "Large-Scale Projects (2 MW to 10 MW)": {},
+      "Very Large Projects (Above 10 MW)": {}
+    },
+    "By End-Use / Customer Segment": {
+      "Commercial & Industrial (C&I)": {
+        "Steel": {},
+        "Foundry & Forging": {},
+        "Non-Steel Metal Processing and Fabrication": {},
+        "Cement and Building Materials": {},
+        "Automotive and Auto Components": {},
+        "Chemicals and Petrochemicals": {},
+        "Pharmaceuticals and Life Sciences": {},
+        "Food and Beverage Processing": {},
+        "Data Centers": {},
+        "Warehousing, Logistics, and Cold Chain": {},
+        "Commercial Real Estate, IT Parks, and Business Parks": {},
+        "Other C&I Customers": {}
+      },
+      "Independent Power Producers (IPPs) / Renewable Developers": {
+        "Open Access Power Developers": {},
+        "Group Captive Power Developers": {},
+        "C&I-Focused Renewable Developers": {},
+        "Hybrid / Firm Power Developers": {},
+        "Other Renewable Developers": {}
+      },
+      "PSU / Government / Public Infrastructure": {
+        "Central Public Sector Undertakings (PSUs)": {},
+        "State PSUs / State-Owned Utilities / Industrial Entities": {},
+        "Public Transit Infrastructure (Railway/Metro, etc.)": {},
+        "Defense / Strategic Establishments": {},
+        "Water, Irrigation, and Municipal Utility Bodies": {},
+        "Other Public Infrastructure Entities": {}
+      }
+    }
+  },
+  "Bihar": {
+    "By Project Type": {
+      "Off-Site Solar EPC": {
+        "Open Access Solar Projects": {},
+        "Group Captive Solar Projects": {},
+        "Third-Party PPA / RESCO Solar Projects": {},
+        "Virtual PPA / Contracted Renewable Power Solutions": {}
+      },
+      "On-Site Solar EPC": {
+        "Captive Ground-Mounted Solar Systems": {},
+        "Solar Carport / Canopy Installations": {}
+      }
+    },
+    "By Solution Configuration": {
+      "Solar-only EPC": {},
+      "Solar + Storage EPC": {},
+      "Solar Hybrid EPC": {}
+    },
+    "By Ownership & Commercial Model": {
+      "Customer-Owned Capex Model": {},
+      "Developer-Owned Opex / PPA Model": {},
+      "Group Captive / SPV Participation Model": {},
+      "Joint Venture / Co-investment Model": {}
+    },
+    "By Project Scale": {
+      "Small-Scale Projects (Up to 500 kW)": {},
+      "Medium-Scale Projects (500 kW to 2 MW)": {},
+      "Large-Scale Projects (2 MW to 10 MW)": {},
+      "Very Large Projects (Above 10 MW)": {}
+    },
+    "By End-Use / Customer Segment": {
+      "Commercial & Industrial (C&I)": {
+        "Steel": {},
+        "Foundry & Forging": {},
+        "Non-Steel Metal Processing and Fabrication": {},
+        "Cement and Building Materials": {},
+        "Automotive and Auto Components": {},
+        "Chemicals and Petrochemicals": {},
+        "Pharmaceuticals and Life Sciences": {},
+        "Food and Beverage Processing": {},
+        "Data Centers": {},
+        "Warehousing, Logistics, and Cold Chain": {},
+        "Commercial Real Estate, IT Parks, and Business Parks": {},
+        "Other C&I Customers": {}
+      },
+      "Independent Power Producers (IPPs) / Renewable Developers": {
+        "Open Access Power Developers": {},
+        "Group Captive Power Developers": {},
+        "C&I-Focused Renewable Developers": {},
+        "Hybrid / Firm Power Developers": {},
+        "Other Renewable Developers": {}
+      },
+      "PSU / Government / Public Infrastructure": {
+        "Central Public Sector Undertakings (PSUs)": {},
+        "State PSUs / State-Owned Utilities / Industrial Entities": {},
+        "Public Transit Infrastructure (Railway/Metro, etc.)": {},
+        "Defense / Strategic Establishments": {},
+        "Water, Irrigation, and Municipal Utility Bodies": {},
+        "Other Public Infrastructure Entities": {}
+      }
+    }
+  },
+  "Rest of East India": {
+    "By Project Type": {
+      "Off-Site Solar EPC": {
+        "Open Access Solar Projects": {},
+        "Group Captive Solar Projects": {},
+        "Third-Party PPA / RESCO Solar Projects": {},
+        "Virtual PPA / Contracted Renewable Power Solutions": {}
+      },
+      "On-Site Solar EPC": {
+        "Captive Ground-Mounted Solar Systems": {},
+        "Solar Carport / Canopy Installations": {}
+      }
+    },
+    "By Solution Configuration": {
+      "Solar-only EPC": {},
+      "Solar + Storage EPC": {},
+      "Solar Hybrid EPC": {}
+    },
+    "By Ownership & Commercial Model": {
+      "Customer-Owned Capex Model": {},
+      "Developer-Owned Opex / PPA Model": {},
+      "Group Captive / SPV Participation Model": {},
+      "Joint Venture / Co-investment Model": {}
+    },
+    "By Project Scale": {
+      "Small-Scale Projects (Up to 500 kW)": {},
+      "Medium-Scale Projects (500 kW to 2 MW)": {},
+      "Large-Scale Projects (2 MW to 10 MW)": {},
+      "Very Large Projects (Above 10 MW)": {}
+    },
+    "By End-Use / Customer Segment": {
+      "Commercial & Industrial (C&I)": {
+        "Steel": {},
+        "Foundry & Forging": {},
+        "Non-Steel Metal Processing and Fabrication": {},
+        "Cement and Building Materials": {},
+        "Automotive and Auto Components": {},
+        "Chemicals and Petrochemicals": {},
+        "Pharmaceuticals and Life Sciences": {},
+        "Food and Beverage Processing": {},
+        "Data Centers": {},
+        "Warehousing, Logistics, and Cold Chain": {},
+        "Commercial Real Estate, IT Parks, and Business Parks": {},
+        "Other C&I Customers": {}
+      },
+      "Independent Power Producers (IPPs) / Renewable Developers": {
+        "Open Access Power Developers": {},
+        "Group Captive Power Developers": {},
+        "C&I-Focused Renewable Developers": {},
+        "Hybrid / Firm Power Developers": {},
+        "Other Renewable Developers": {}
+      },
+      "PSU / Government / Public Infrastructure": {
+        "Central Public Sector Undertakings (PSUs)": {},
+        "State PSUs / State-Owned Utilities / Industrial Entities": {},
+        "Public Transit Infrastructure (Railway/Metro, etc.)": {},
+        "Defense / Strategic Establishments": {},
+        "Water, Irrigation, and Municipal Utility Bodies": {},
+        "Other Public Infrastructure Entities": {}
+      }
+    }
+  },
+  "Karnataka": {
+    "By Project Type": {
+      "Off-Site Solar EPC": {
+        "Open Access Solar Projects": {},
+        "Group Captive Solar Projects": {},
+        "Third-Party PPA / RESCO Solar Projects": {},
+        "Virtual PPA / Contracted Renewable Power Solutions": {}
+      },
+      "On-Site Solar EPC": {
+        "Captive Ground-Mounted Solar Systems": {},
+        "Solar Carport / Canopy Installations": {}
+      }
+    },
+    "By Solution Configuration": {
+      "Solar-only EPC": {},
+      "Solar + Storage EPC": {},
+      "Solar Hybrid EPC": {}
+    },
+    "By Ownership & Commercial Model": {
+      "Customer-Owned Capex Model": {},
+      "Developer-Owned Opex / PPA Model": {},
+      "Group Captive / SPV Participation Model": {},
+      "Joint Venture / Co-investment Model": {}
+    },
+    "By Project Scale": {
+      "Small-Scale Projects (Up to 500 kW)": {},
+      "Medium-Scale Projects (500 kW to 2 MW)": {},
+      "Large-Scale Projects (2 MW to 10 MW)": {},
+      "Very Large Projects (Above 10 MW)": {}
+    },
+    "By End-Use / Customer Segment": {
+      "Commercial & Industrial (C&I)": {
+        "Steel": {},
+        "Foundry & Forging": {},
+        "Non-Steel Metal Processing and Fabrication": {},
+        "Cement and Building Materials": {},
+        "Automotive and Auto Components": {},
+        "Chemicals and Petrochemicals": {},
+        "Pharmaceuticals and Life Sciences": {},
+        "Food and Beverage Processing": {},
+        "Data Centers": {},
+        "Warehousing, Logistics, and Cold Chain": {},
+        "Commercial Real Estate, IT Parks, and Business Parks": {},
+        "Other C&I Customers": {}
+      },
+      "Independent Power Producers (IPPs) / Renewable Developers": {
+        "Open Access Power Developers": {},
+        "Group Captive Power Developers": {},
+        "C&I-Focused Renewable Developers": {},
+        "Hybrid / Firm Power Developers": {},
+        "Other Renewable Developers": {}
+      },
+      "PSU / Government / Public Infrastructure": {
+        "Central Public Sector Undertakings (PSUs)": {},
+        "State PSUs / State-Owned Utilities / Industrial Entities": {},
+        "Public Transit Infrastructure (Railway/Metro, etc.)": {},
+        "Defense / Strategic Establishments": {},
+        "Water, Irrigation, and Municipal Utility Bodies": {},
+        "Other Public Infrastructure Entities": {}
+      }
+    }
+  },
+  "Tamil Nadu": {
+    "By Project Type": {
+      "Off-Site Solar EPC": {
+        "Open Access Solar Projects": {},
+        "Group Captive Solar Projects": {},
+        "Third-Party PPA / RESCO Solar Projects": {},
+        "Virtual PPA / Contracted Renewable Power Solutions": {}
+      },
+      "On-Site Solar EPC": {
+        "Captive Ground-Mounted Solar Systems": {},
+        "Solar Carport / Canopy Installations": {}
+      }
+    },
+    "By Solution Configuration": {
+      "Solar-only EPC": {},
+      "Solar + Storage EPC": {},
+      "Solar Hybrid EPC": {}
+    },
+    "By Ownership & Commercial Model": {
+      "Customer-Owned Capex Model": {},
+      "Developer-Owned Opex / PPA Model": {},
+      "Group Captive / SPV Participation Model": {},
+      "Joint Venture / Co-investment Model": {}
+    },
+    "By Project Scale": {
+      "Small-Scale Projects (Up to 500 kW)": {},
+      "Medium-Scale Projects (500 kW to 2 MW)": {},
+      "Large-Scale Projects (2 MW to 10 MW)": {},
+      "Very Large Projects (Above 10 MW)": {}
+    },
+    "By End-Use / Customer Segment": {
+      "Commercial & Industrial (C&I)": {
+        "Steel": {},
+        "Foundry & Forging": {},
+        "Non-Steel Metal Processing and Fabrication": {},
+        "Cement and Building Materials": {},
+        "Automotive and Auto Components": {},
+        "Chemicals and Petrochemicals": {},
+        "Pharmaceuticals and Life Sciences": {},
+        "Food and Beverage Processing": {},
+        "Data Centers": {},
+        "Warehousing, Logistics, and Cold Chain": {},
+        "Commercial Real Estate, IT Parks, and Business Parks": {},
+        "Other C&I Customers": {}
+      },
+      "Independent Power Producers (IPPs) / Renewable Developers": {
+        "Open Access Power Developers": {},
+        "Group Captive Power Developers": {},
+        "C&I-Focused Renewable Developers": {},
+        "Hybrid / Firm Power Developers": {},
+        "Other Renewable Developers": {}
+      },
+      "PSU / Government / Public Infrastructure": {
+        "Central Public Sector Undertakings (PSUs)": {},
+        "State PSUs / State-Owned Utilities / Industrial Entities": {},
+        "Public Transit Infrastructure (Railway/Metro, etc.)": {},
+        "Defense / Strategic Establishments": {},
+        "Water, Irrigation, and Municipal Utility Bodies": {},
+        "Other Public Infrastructure Entities": {}
+      }
+    }
+  },
+  "Telangana": {
+    "By Project Type": {
+      "Off-Site Solar EPC": {
+        "Open Access Solar Projects": {},
+        "Group Captive Solar Projects": {},
+        "Third-Party PPA / RESCO Solar Projects": {},
+        "Virtual PPA / Contracted Renewable Power Solutions": {}
+      },
+      "On-Site Solar EPC": {
+        "Captive Ground-Mounted Solar Systems": {},
+        "Solar Carport / Canopy Installations": {}
+      }
+    },
+    "By Solution Configuration": {
+      "Solar-only EPC": {},
+      "Solar + Storage EPC": {},
+      "Solar Hybrid EPC": {}
+    },
+    "By Ownership & Commercial Model": {
+      "Customer-Owned Capex Model": {},
+      "Developer-Owned Opex / PPA Model": {},
+      "Group Captive / SPV Participation Model": {},
+      "Joint Venture / Co-investment Model": {}
+    },
+    "By Project Scale": {
+      "Small-Scale Projects (Up to 500 kW)": {},
+      "Medium-Scale Projects (500 kW to 2 MW)": {},
+      "Large-Scale Projects (2 MW to 10 MW)": {},
+      "Very Large Projects (Above 10 MW)": {}
+    },
+    "By End-Use / Customer Segment": {
+      "Commercial & Industrial (C&I)": {
+        "Steel": {},
+        "Foundry & Forging": {},
+        "Non-Steel Metal Processing and Fabrication": {},
+        "Cement and Building Materials": {},
+        "Automotive and Auto Components": {},
+        "Chemicals and Petrochemicals": {},
+        "Pharmaceuticals and Life Sciences": {},
+        "Food and Beverage Processing": {},
+        "Data Centers": {},
+        "Warehousing, Logistics, and Cold Chain": {},
+        "Commercial Real Estate, IT Parks, and Business Parks": {},
+        "Other C&I Customers": {}
+      },
+      "Independent Power Producers (IPPs) / Renewable Developers": {
+        "Open Access Power Developers": {},
+        "Group Captive Power Developers": {},
+        "C&I-Focused Renewable Developers": {},
+        "Hybrid / Firm Power Developers": {},
+        "Other Renewable Developers": {}
+      },
+      "PSU / Government / Public Infrastructure": {
+        "Central Public Sector Undertakings (PSUs)": {},
+        "State PSUs / State-Owned Utilities / Industrial Entities": {},
+        "Public Transit Infrastructure (Railway/Metro, etc.)": {},
+        "Defense / Strategic Establishments": {},
+        "Water, Irrigation, and Municipal Utility Bodies": {},
+        "Other Public Infrastructure Entities": {}
+      }
+    }
+  },
+  "Andhra Pradesh": {
+    "By Project Type": {
+      "Off-Site Solar EPC": {
+        "Open Access Solar Projects": {},
+        "Group Captive Solar Projects": {},
+        "Third-Party PPA / RESCO Solar Projects": {},
+        "Virtual PPA / Contracted Renewable Power Solutions": {}
+      },
+      "On-Site Solar EPC": {
+        "Captive Ground-Mounted Solar Systems": {},
+        "Solar Carport / Canopy Installations": {}
+      }
+    },
+    "By Solution Configuration": {
+      "Solar-only EPC": {},
+      "Solar + Storage EPC": {},
+      "Solar Hybrid EPC": {}
+    },
+    "By Ownership & Commercial Model": {
+      "Customer-Owned Capex Model": {},
+      "Developer-Owned Opex / PPA Model": {},
+      "Group Captive / SPV Participation Model": {},
+      "Joint Venture / Co-investment Model": {}
+    },
+    "By Project Scale": {
+      "Small-Scale Projects (Up to 500 kW)": {},
+      "Medium-Scale Projects (500 kW to 2 MW)": {},
+      "Large-Scale Projects (2 MW to 10 MW)": {},
+      "Very Large Projects (Above 10 MW)": {}
+    },
+    "By End-Use / Customer Segment": {
+      "Commercial & Industrial (C&I)": {
+        "Steel": {},
+        "Foundry & Forging": {},
+        "Non-Steel Metal Processing and Fabrication": {},
+        "Cement and Building Materials": {},
+        "Automotive and Auto Components": {},
+        "Chemicals and Petrochemicals": {},
+        "Pharmaceuticals and Life Sciences": {},
+        "Food and Beverage Processing": {},
+        "Data Centers": {},
+        "Warehousing, Logistics, and Cold Chain": {},
+        "Commercial Real Estate, IT Parks, and Business Parks": {},
+        "Other C&I Customers": {}
+      },
+      "Independent Power Producers (IPPs) / Renewable Developers": {
+        "Open Access Power Developers": {},
+        "Group Captive Power Developers": {},
+        "C&I-Focused Renewable Developers": {},
+        "Hybrid / Firm Power Developers": {},
+        "Other Renewable Developers": {}
+      },
+      "PSU / Government / Public Infrastructure": {
+        "Central Public Sector Undertakings (PSUs)": {},
+        "State PSUs / State-Owned Utilities / Industrial Entities": {},
+        "Public Transit Infrastructure (Railway/Metro, etc.)": {},
+        "Defense / Strategic Establishments": {},
+        "Water, Irrigation, and Municipal Utility Bodies": {},
+        "Other Public Infrastructure Entities": {}
+      }
+    }
+  },
+  "Kerala": {
+    "By Project Type": {
+      "Off-Site Solar EPC": {
+        "Open Access Solar Projects": {},
+        "Group Captive Solar Projects": {},
+        "Third-Party PPA / RESCO Solar Projects": {},
+        "Virtual PPA / Contracted Renewable Power Solutions": {}
+      },
+      "On-Site Solar EPC": {
+        "Captive Ground-Mounted Solar Systems": {},
+        "Solar Carport / Canopy Installations": {}
+      }
+    },
+    "By Solution Configuration": {
+      "Solar-only EPC": {},
+      "Solar + Storage EPC": {},
+      "Solar Hybrid EPC": {}
+    },
+    "By Ownership & Commercial Model": {
+      "Customer-Owned Capex Model": {},
+      "Developer-Owned Opex / PPA Model": {},
+      "Group Captive / SPV Participation Model": {},
+      "Joint Venture / Co-investment Model": {}
+    },
+    "By Project Scale": {
+      "Small-Scale Projects (Up to 500 kW)": {},
+      "Medium-Scale Projects (500 kW to 2 MW)": {},
+      "Large-Scale Projects (2 MW to 10 MW)": {},
+      "Very Large Projects (Above 10 MW)": {}
+    },
+    "By End-Use / Customer Segment": {
+      "Commercial & Industrial (C&I)": {
+        "Steel": {},
+        "Foundry & Forging": {},
+        "Non-Steel Metal Processing and Fabrication": {},
+        "Cement and Building Materials": {},
+        "Automotive and Auto Components": {},
+        "Chemicals and Petrochemicals": {},
+        "Pharmaceuticals and Life Sciences": {},
+        "Food and Beverage Processing": {},
+        "Data Centers": {},
+        "Warehousing, Logistics, and Cold Chain": {},
+        "Commercial Real Estate, IT Parks, and Business Parks": {},
+        "Other C&I Customers": {}
+      },
+      "Independent Power Producers (IPPs) / Renewable Developers": {
+        "Open Access Power Developers": {},
+        "Group Captive Power Developers": {},
+        "C&I-Focused Renewable Developers": {},
+        "Hybrid / Firm Power Developers": {},
+        "Other Renewable Developers": {}
+      },
+      "PSU / Government / Public Infrastructure": {
+        "Central Public Sector Undertakings (PSUs)": {},
+        "State PSUs / State-Owned Utilities / Industrial Entities": {},
+        "Public Transit Infrastructure (Railway/Metro, etc.)": {},
+        "Defense / Strategic Establishments": {},
+        "Water, Irrigation, and Municipal Utility Bodies": {},
+        "Other Public Infrastructure Entities": {}
+      }
+    }
+  },
+  "Rest of South India": {
+    "By Project Type": {
+      "Off-Site Solar EPC": {
+        "Open Access Solar Projects": {},
+        "Group Captive Solar Projects": {},
+        "Third-Party PPA / RESCO Solar Projects": {},
+        "Virtual PPA / Contracted Renewable Power Solutions": {}
+      },
+      "On-Site Solar EPC": {
+        "Captive Ground-Mounted Solar Systems": {},
+        "Solar Carport / Canopy Installations": {}
+      }
+    },
+    "By Solution Configuration": {
+      "Solar-only EPC": {},
+      "Solar + Storage EPC": {},
+      "Solar Hybrid EPC": {}
+    },
+    "By Ownership & Commercial Model": {
+      "Customer-Owned Capex Model": {},
+      "Developer-Owned Opex / PPA Model": {},
+      "Group Captive / SPV Participation Model": {},
+      "Joint Venture / Co-investment Model": {}
+    },
+    "By Project Scale": {
+      "Small-Scale Projects (Up to 500 kW)": {},
+      "Medium-Scale Projects (500 kW to 2 MW)": {},
+      "Large-Scale Projects (2 MW to 10 MW)": {},
+      "Very Large Projects (Above 10 MW)": {}
+    },
+    "By End-Use / Customer Segment": {
+      "Commercial & Industrial (C&I)": {
+        "Steel": {},
+        "Foundry & Forging": {},
+        "Non-Steel Metal Processing and Fabrication": {},
+        "Cement and Building Materials": {},
+        "Automotive and Auto Components": {},
+        "Chemicals and Petrochemicals": {},
+        "Pharmaceuticals and Life Sciences": {},
+        "Food and Beverage Processing": {},
+        "Data Centers": {},
+        "Warehousing, Logistics, and Cold Chain": {},
+        "Commercial Real Estate, IT Parks, and Business Parks": {},
+        "Other C&I Customers": {}
+      },
+      "Independent Power Producers (IPPs) / Renewable Developers": {
+        "Open Access Power Developers": {},
+        "Group Captive Power Developers": {},
+        "C&I-Focused Renewable Developers": {},
+        "Hybrid / Firm Power Developers": {},
+        "Other Renewable Developers": {}
+      },
+      "PSU / Government / Public Infrastructure": {
+        "Central Public Sector Undertakings (PSUs)": {},
+        "State PSUs / State-Owned Utilities / Industrial Entities": {},
+        "Public Transit Infrastructure (Railway/Metro, etc.)": {},
+        "Defense / Strategic Establishments": {},
+        "Water, Irrigation, and Municipal Utility Bodies": {},
+        "Other Public Infrastructure Entities": {}
+      }
+    }
+  },
+  "Maharashtra": {
+    "By Project Type": {
+      "Off-Site Solar EPC": {
+        "Open Access Solar Projects": {},
+        "Group Captive Solar Projects": {},
+        "Third-Party PPA / RESCO Solar Projects": {},
+        "Virtual PPA / Contracted Renewable Power Solutions": {}
+      },
+      "On-Site Solar EPC": {
+        "Captive Ground-Mounted Solar Systems": {},
+        "Solar Carport / Canopy Installations": {}
+      }
+    },
+    "By Solution Configuration": {
+      "Solar-only EPC": {},
+      "Solar + Storage EPC": {},
+      "Solar Hybrid EPC": {}
+    },
+    "By Ownership & Commercial Model": {
+      "Customer-Owned Capex Model": {},
+      "Developer-Owned Opex / PPA Model": {},
+      "Group Captive / SPV Participation Model": {},
+      "Joint Venture / Co-investment Model": {}
+    },
+    "By Project Scale": {
+      "Small-Scale Projects (Up to 500 kW)": {},
+      "Medium-Scale Projects (500 kW to 2 MW)": {},
+      "Large-Scale Projects (2 MW to 10 MW)": {},
+      "Very Large Projects (Above 10 MW)": {}
+    },
+    "By End-Use / Customer Segment": {
+      "Commercial & Industrial (C&I)": {
+        "Steel": {},
+        "Foundry & Forging": {},
+        "Non-Steel Metal Processing and Fabrication": {},
+        "Cement and Building Materials": {},
+        "Automotive and Auto Components": {},
+        "Chemicals and Petrochemicals": {},
+        "Pharmaceuticals and Life Sciences": {},
+        "Food and Beverage Processing": {},
+        "Data Centers": {},
+        "Warehousing, Logistics, and Cold Chain": {},
+        "Commercial Real Estate, IT Parks, and Business Parks": {},
+        "Other C&I Customers": {}
+      },
+      "Independent Power Producers (IPPs) / Renewable Developers": {
+        "Open Access Power Developers": {},
+        "Group Captive Power Developers": {},
+        "C&I-Focused Renewable Developers": {},
+        "Hybrid / Firm Power Developers": {},
+        "Other Renewable Developers": {}
+      },
+      "PSU / Government / Public Infrastructure": {
+        "Central Public Sector Undertakings (PSUs)": {},
+        "State PSUs / State-Owned Utilities / Industrial Entities": {},
+        "Public Transit Infrastructure (Railway/Metro, etc.)": {},
+        "Defense / Strategic Establishments": {},
+        "Water, Irrigation, and Municipal Utility Bodies": {},
+        "Other Public Infrastructure Entities": {}
+      }
+    }
+  },
+  "Gujarat": {
+    "By Project Type": {
+      "Off-Site Solar EPC": {
+        "Open Access Solar Projects": {},
+        "Group Captive Solar Projects": {},
+        "Third-Party PPA / RESCO Solar Projects": {},
+        "Virtual PPA / Contracted Renewable Power Solutions": {}
+      },
+      "On-Site Solar EPC": {
+        "Captive Ground-Mounted Solar Systems": {},
+        "Solar Carport / Canopy Installations": {}
+      }
+    },
+    "By Solution Configuration": {
+      "Solar-only EPC": {},
+      "Solar + Storage EPC": {},
+      "Solar Hybrid EPC": {}
+    },
+    "By Ownership & Commercial Model": {
+      "Customer-Owned Capex Model": {},
+      "Developer-Owned Opex / PPA Model": {},
+      "Group Captive / SPV Participation Model": {},
+      "Joint Venture / Co-investment Model": {}
+    },
+    "By Project Scale": {
+      "Small-Scale Projects (Up to 500 kW)": {},
+      "Medium-Scale Projects (500 kW to 2 MW)": {},
+      "Large-Scale Projects (2 MW to 10 MW)": {},
+      "Very Large Projects (Above 10 MW)": {}
+    },
+    "By End-Use / Customer Segment": {
+      "Commercial & Industrial (C&I)": {
+        "Steel": {},
+        "Foundry & Forging": {},
+        "Non-Steel Metal Processing and Fabrication": {},
+        "Cement and Building Materials": {},
+        "Automotive and Auto Components": {},
+        "Chemicals and Petrochemicals": {},
+        "Pharmaceuticals and Life Sciences": {},
+        "Food and Beverage Processing": {},
+        "Data Centers": {},
+        "Warehousing, Logistics, and Cold Chain": {},
+        "Commercial Real Estate, IT Parks, and Business Parks": {},
+        "Other C&I Customers": {}
+      },
+      "Independent Power Producers (IPPs) / Renewable Developers": {
+        "Open Access Power Developers": {},
+        "Group Captive Power Developers": {},
+        "C&I-Focused Renewable Developers": {},
+        "Hybrid / Firm Power Developers": {},
+        "Other Renewable Developers": {}
+      },
+      "PSU / Government / Public Infrastructure": {
+        "Central Public Sector Undertakings (PSUs)": {},
+        "State PSUs / State-Owned Utilities / Industrial Entities": {},
+        "Public Transit Infrastructure (Railway/Metro, etc.)": {},
+        "Defense / Strategic Establishments": {},
+        "Water, Irrigation, and Municipal Utility Bodies": {},
+        "Other Public Infrastructure Entities": {}
+      }
+    }
+  },
+  "Madhya Pradesh": {
+    "By Project Type": {
+      "Off-Site Solar EPC": {
+        "Open Access Solar Projects": {},
+        "Group Captive Solar Projects": {},
+        "Third-Party PPA / RESCO Solar Projects": {},
+        "Virtual PPA / Contracted Renewable Power Solutions": {}
+      },
+      "On-Site Solar EPC": {
+        "Captive Ground-Mounted Solar Systems": {},
+        "Solar Carport / Canopy Installations": {}
+      }
+    },
+    "By Solution Configuration": {
+      "Solar-only EPC": {},
+      "Solar + Storage EPC": {},
+      "Solar Hybrid EPC": {}
+    },
+    "By Ownership & Commercial Model": {
+      "Customer-Owned Capex Model": {},
+      "Developer-Owned Opex / PPA Model": {},
+      "Group Captive / SPV Participation Model": {},
+      "Joint Venture / Co-investment Model": {}
+    },
+    "By Project Scale": {
+      "Small-Scale Projects (Up to 500 kW)": {},
+      "Medium-Scale Projects (500 kW to 2 MW)": {},
+      "Large-Scale Projects (2 MW to 10 MW)": {},
+      "Very Large Projects (Above 10 MW)": {}
+    },
+    "By End-Use / Customer Segment": {
+      "Commercial & Industrial (C&I)": {
+        "Steel": {},
+        "Foundry & Forging": {},
+        "Non-Steel Metal Processing and Fabrication": {},
+        "Cement and Building Materials": {},
+        "Automotive and Auto Components": {},
+        "Chemicals and Petrochemicals": {},
+        "Pharmaceuticals and Life Sciences": {},
+        "Food and Beverage Processing": {},
+        "Data Centers": {},
+        "Warehousing, Logistics, and Cold Chain": {},
+        "Commercial Real Estate, IT Parks, and Business Parks": {},
+        "Other C&I Customers": {}
+      },
+      "Independent Power Producers (IPPs) / Renewable Developers": {
+        "Open Access Power Developers": {},
+        "Group Captive Power Developers": {},
+        "C&I-Focused Renewable Developers": {},
+        "Hybrid / Firm Power Developers": {},
+        "Other Renewable Developers": {}
+      },
+      "PSU / Government / Public Infrastructure": {
+        "Central Public Sector Undertakings (PSUs)": {},
+        "State PSUs / State-Owned Utilities / Industrial Entities": {},
+        "Public Transit Infrastructure (Railway/Metro, etc.)": {},
+        "Defense / Strategic Establishments": {},
+        "Water, Irrigation, and Municipal Utility Bodies": {},
+        "Other Public Infrastructure Entities": {}
+      }
+    }
+  },
+  "Chhattisgarh": {
+    "By Project Type": {
+      "Off-Site Solar EPC": {
+        "Open Access Solar Projects": {},
+        "Group Captive Solar Projects": {},
+        "Third-Party PPA / RESCO Solar Projects": {},
+        "Virtual PPA / Contracted Renewable Power Solutions": {}
+      },
+      "On-Site Solar EPC": {
+        "Captive Ground-Mounted Solar Systems": {},
+        "Solar Carport / Canopy Installations": {}
+      }
+    },
+    "By Solution Configuration": {
+      "Solar-only EPC": {},
+      "Solar + Storage EPC": {},
+      "Solar Hybrid EPC": {}
+    },
+    "By Ownership & Commercial Model": {
+      "Customer-Owned Capex Model": {},
+      "Developer-Owned Opex / PPA Model": {},
+      "Group Captive / SPV Participation Model": {},
+      "Joint Venture / Co-investment Model": {}
+    },
+    "By Project Scale": {
+      "Small-Scale Projects (Up to 500 kW)": {},
+      "Medium-Scale Projects (500 kW to 2 MW)": {},
+      "Large-Scale Projects (2 MW to 10 MW)": {},
+      "Very Large Projects (Above 10 MW)": {}
+    },
+    "By End-Use / Customer Segment": {
+      "Commercial & Industrial (C&I)": {
+        "Steel": {},
+        "Foundry & Forging": {},
+        "Non-Steel Metal Processing and Fabrication": {},
+        "Cement and Building Materials": {},
+        "Automotive and Auto Components": {},
+        "Chemicals and Petrochemicals": {},
+        "Pharmaceuticals and Life Sciences": {},
+        "Food and Beverage Processing": {},
+        "Data Centers": {},
+        "Warehousing, Logistics, and Cold Chain": {},
+        "Commercial Real Estate, IT Parks, and Business Parks": {},
+        "Other C&I Customers": {}
+      },
+      "Independent Power Producers (IPPs) / Renewable Developers": {
+        "Open Access Power Developers": {},
+        "Group Captive Power Developers": {},
+        "C&I-Focused Renewable Developers": {},
+        "Hybrid / Firm Power Developers": {},
+        "Other Renewable Developers": {}
+      },
+      "PSU / Government / Public Infrastructure": {
+        "Central Public Sector Undertakings (PSUs)": {},
+        "State PSUs / State-Owned Utilities / Industrial Entities": {},
+        "Public Transit Infrastructure (Railway/Metro, etc.)": {},
+        "Defense / Strategic Establishments": {},
+        "Water, Irrigation, and Municipal Utility Bodies": {},
+        "Other Public Infrastructure Entities": {}
+      }
+    }
+  },
+  "Goa": {
+    "By Project Type": {
+      "Off-Site Solar EPC": {
+        "Open Access Solar Projects": {},
+        "Group Captive Solar Projects": {},
+        "Third-Party PPA / RESCO Solar Projects": {},
+        "Virtual PPA / Contracted Renewable Power Solutions": {}
+      },
+      "On-Site Solar EPC": {
+        "Captive Ground-Mounted Solar Systems": {},
+        "Solar Carport / Canopy Installations": {}
+      }
+    },
+    "By Solution Configuration": {
+      "Solar-only EPC": {},
+      "Solar + Storage EPC": {},
+      "Solar Hybrid EPC": {}
+    },
+    "By Ownership & Commercial Model": {
+      "Customer-Owned Capex Model": {},
+      "Developer-Owned Opex / PPA Model": {},
+      "Group Captive / SPV Participation Model": {},
+      "Joint Venture / Co-investment Model": {}
+    },
+    "By Project Scale": {
+      "Small-Scale Projects (Up to 500 kW)": {},
+      "Medium-Scale Projects (500 kW to 2 MW)": {},
+      "Large-Scale Projects (2 MW to 10 MW)": {},
+      "Very Large Projects (Above 10 MW)": {}
+    },
+    "By End-Use / Customer Segment": {
+      "Commercial & Industrial (C&I)": {
+        "Steel": {},
+        "Foundry & Forging": {},
+        "Non-Steel Metal Processing and Fabrication": {},
+        "Cement and Building Materials": {},
+        "Automotive and Auto Components": {},
+        "Chemicals and Petrochemicals": {},
+        "Pharmaceuticals and Life Sciences": {},
+        "Food and Beverage Processing": {},
+        "Data Centers": {},
+        "Warehousing, Logistics, and Cold Chain": {},
+        "Commercial Real Estate, IT Parks, and Business Parks": {},
+        "Other C&I Customers": {}
+      },
+      "Independent Power Producers (IPPs) / Renewable Developers": {
+        "Open Access Power Developers": {},
+        "Group Captive Power Developers": {},
+        "C&I-Focused Renewable Developers": {},
+        "Hybrid / Firm Power Developers": {},
+        "Other Renewable Developers": {}
+      },
+      "PSU / Government / Public Infrastructure": {
+        "Central Public Sector Undertakings (PSUs)": {},
+        "State PSUs / State-Owned Utilities / Industrial Entities": {},
+        "Public Transit Infrastructure (Railway/Metro, etc.)": {},
+        "Defense / Strategic Establishments": {},
+        "Water, Irrigation, and Municipal Utility Bodies": {},
+        "Other Public Infrastructure Entities": {}
+      }
+    }
+  },
+  "Rest of West India": {
+    "By Project Type": {
+      "Off-Site Solar EPC": {
+        "Open Access Solar Projects": {},
+        "Group Captive Solar Projects": {},
+        "Third-Party PPA / RESCO Solar Projects": {},
+        "Virtual PPA / Contracted Renewable Power Solutions": {}
+      },
+      "On-Site Solar EPC": {
+        "Captive Ground-Mounted Solar Systems": {},
+        "Solar Carport / Canopy Installations": {}
+      }
+    },
+    "By Solution Configuration": {
+      "Solar-only EPC": {},
+      "Solar + Storage EPC": {},
+      "Solar Hybrid EPC": {}
+    },
+    "By Ownership & Commercial Model": {
+      "Customer-Owned Capex Model": {},
+      "Developer-Owned Opex / PPA Model": {},
+      "Group Captive / SPV Participation Model": {},
+      "Joint Venture / Co-investment Model": {}
+    },
+    "By Project Scale": {
+      "Small-Scale Projects (Up to 500 kW)": {},
+      "Medium-Scale Projects (500 kW to 2 MW)": {},
+      "Large-Scale Projects (2 MW to 10 MW)": {},
+      "Very Large Projects (Above 10 MW)": {}
+    },
+    "By End-Use / Customer Segment": {
+      "Commercial & Industrial (C&I)": {
+        "Steel": {},
+        "Foundry & Forging": {},
+        "Non-Steel Metal Processing and Fabrication": {},
+        "Cement and Building Materials": {},
+        "Automotive and Auto Components": {},
+        "Chemicals and Petrochemicals": {},
+        "Pharmaceuticals and Life Sciences": {},
+        "Food and Beverage Processing": {},
+        "Data Centers": {},
+        "Warehousing, Logistics, and Cold Chain": {},
+        "Commercial Real Estate, IT Parks, and Business Parks": {},
+        "Other C&I Customers": {}
+      },
+      "Independent Power Producers (IPPs) / Renewable Developers": {
+        "Open Access Power Developers": {},
+        "Group Captive Power Developers": {},
+        "C&I-Focused Renewable Developers": {},
+        "Hybrid / Firm Power Developers": {},
+        "Other Renewable Developers": {}
+      },
+      "PSU / Government / Public Infrastructure": {
+        "Central Public Sector Undertakings (PSUs)": {},
+        "State PSUs / State-Owned Utilities / Industrial Entities": {},
+        "Public Transit Infrastructure (Railway/Metro, etc.)": {},
+        "Defense / Strategic Establishments": {},
+        "Water, Irrigation, and Municipal Utility Bodies": {},
+        "Other Public Infrastructure Entities": {}
+      }
+    }
+  },
+  "Assam": {
+    "By Project Type": {
+      "Off-Site Solar EPC": {
+        "Open Access Solar Projects": {},
+        "Group Captive Solar Projects": {},
+        "Third-Party PPA / RESCO Solar Projects": {},
+        "Virtual PPA / Contracted Renewable Power Solutions": {}
+      },
+      "On-Site Solar EPC": {
+        "Captive Ground-Mounted Solar Systems": {},
+        "Solar Carport / Canopy Installations": {}
+      }
+    },
+    "By Solution Configuration": {
+      "Solar-only EPC": {},
+      "Solar + Storage EPC": {},
+      "Solar Hybrid EPC": {}
+    },
+    "By Ownership & Commercial Model": {
+      "Customer-Owned Capex Model": {},
+      "Developer-Owned Opex / PPA Model": {},
+      "Group Captive / SPV Participation Model": {},
+      "Joint Venture / Co-investment Model": {}
+    },
+    "By Project Scale": {
+      "Small-Scale Projects (Up to 500 kW)": {},
+      "Medium-Scale Projects (500 kW to 2 MW)": {},
+      "Large-Scale Projects (2 MW to 10 MW)": {},
+      "Very Large Projects (Above 10 MW)": {}
+    },
+    "By End-Use / Customer Segment": {
+      "Commercial & Industrial (C&I)": {
+        "Steel": {},
+        "Foundry & Forging": {},
+        "Non-Steel Metal Processing and Fabrication": {},
+        "Cement and Building Materials": {},
+        "Automotive and Auto Components": {},
+        "Chemicals and Petrochemicals": {},
+        "Pharmaceuticals and Life Sciences": {},
+        "Food and Beverage Processing": {},
+        "Data Centers": {},
+        "Warehousing, Logistics, and Cold Chain": {},
+        "Commercial Real Estate, IT Parks, and Business Parks": {},
+        "Other C&I Customers": {}
+      },
+      "Independent Power Producers (IPPs) / Renewable Developers": {
+        "Open Access Power Developers": {},
+        "Group Captive Power Developers": {},
+        "C&I-Focused Renewable Developers": {},
+        "Hybrid / Firm Power Developers": {},
+        "Other Renewable Developers": {}
+      },
+      "PSU / Government / Public Infrastructure": {
+        "Central Public Sector Undertakings (PSUs)": {},
+        "State PSUs / State-Owned Utilities / Industrial Entities": {},
+        "Public Transit Infrastructure (Railway/Metro, etc.)": {},
+        "Defense / Strategic Establishments": {},
+        "Water, Irrigation, and Municipal Utility Bodies": {},
+        "Other Public Infrastructure Entities": {}
+      }
+    }
+  },
+  "Sikkim": {
+    "By Project Type": {
+      "Off-Site Solar EPC": {
+        "Open Access Solar Projects": {},
+        "Group Captive Solar Projects": {},
+        "Third-Party PPA / RESCO Solar Projects": {},
+        "Virtual PPA / Contracted Renewable Power Solutions": {}
+      },
+      "On-Site Solar EPC": {
+        "Captive Ground-Mounted Solar Systems": {},
+        "Solar Carport / Canopy Installations": {}
+      }
+    },
+    "By Solution Configuration": {
+      "Solar-only EPC": {},
+      "Solar + Storage EPC": {},
+      "Solar Hybrid EPC": {}
+    },
+    "By Ownership & Commercial Model": {
+      "Customer-Owned Capex Model": {},
+      "Developer-Owned Opex / PPA Model": {},
+      "Group Captive / SPV Participation Model": {},
+      "Joint Venture / Co-investment Model": {}
+    },
+    "By Project Scale": {
+      "Small-Scale Projects (Up to 500 kW)": {},
+      "Medium-Scale Projects (500 kW to 2 MW)": {},
+      "Large-Scale Projects (2 MW to 10 MW)": {},
+      "Very Large Projects (Above 10 MW)": {}
+    },
+    "By End-Use / Customer Segment": {
+      "Commercial & Industrial (C&I)": {
+        "Steel": {},
+        "Foundry & Forging": {},
+        "Non-Steel Metal Processing and Fabrication": {},
+        "Cement and Building Materials": {},
+        "Automotive and Auto Components": {},
+        "Chemicals and Petrochemicals": {},
+        "Pharmaceuticals and Life Sciences": {},
+        "Food and Beverage Processing": {},
+        "Data Centers": {},
+        "Warehousing, Logistics, and Cold Chain": {},
+        "Commercial Real Estate, IT Parks, and Business Parks": {},
+        "Other C&I Customers": {}
+      },
+      "Independent Power Producers (IPPs) / Renewable Developers": {
+        "Open Access Power Developers": {},
+        "Group Captive Power Developers": {},
+        "C&I-Focused Renewable Developers": {},
+        "Hybrid / Firm Power Developers": {},
+        "Other Renewable Developers": {}
+      },
+      "PSU / Government / Public Infrastructure": {
+        "Central Public Sector Undertakings (PSUs)": {},
+        "State PSUs / State-Owned Utilities / Industrial Entities": {},
+        "Public Transit Infrastructure (Railway/Metro, etc.)": {},
+        "Defense / Strategic Establishments": {},
+        "Water, Irrigation, and Municipal Utility Bodies": {},
+        "Other Public Infrastructure Entities": {}
+      }
+    }
+  },
+  "Tripura": {
+    "By Project Type": {
+      "Off-Site Solar EPC": {
+        "Open Access Solar Projects": {},
+        "Group Captive Solar Projects": {},
+        "Third-Party PPA / RESCO Solar Projects": {},
+        "Virtual PPA / Contracted Renewable Power Solutions": {}
+      },
+      "On-Site Solar EPC": {
+        "Captive Ground-Mounted Solar Systems": {},
+        "Solar Carport / Canopy Installations": {}
+      }
+    },
+    "By Solution Configuration": {
+      "Solar-only EPC": {},
+      "Solar + Storage EPC": {},
+      "Solar Hybrid EPC": {}
+    },
+    "By Ownership & Commercial Model": {
+      "Customer-Owned Capex Model": {},
+      "Developer-Owned Opex / PPA Model": {},
+      "Group Captive / SPV Participation Model": {},
+      "Joint Venture / Co-investment Model": {}
+    },
+    "By Project Scale": {
+      "Small-Scale Projects (Up to 500 kW)": {},
+      "Medium-Scale Projects (500 kW to 2 MW)": {},
+      "Large-Scale Projects (2 MW to 10 MW)": {},
+      "Very Large Projects (Above 10 MW)": {}
+    },
+    "By End-Use / Customer Segment": {
+      "Commercial & Industrial (C&I)": {
+        "Steel": {},
+        "Foundry & Forging": {},
+        "Non-Steel Metal Processing and Fabrication": {},
+        "Cement and Building Materials": {},
+        "Automotive and Auto Components": {},
+        "Chemicals and Petrochemicals": {},
+        "Pharmaceuticals and Life Sciences": {},
+        "Food and Beverage Processing": {},
+        "Data Centers": {},
+        "Warehousing, Logistics, and Cold Chain": {},
+        "Commercial Real Estate, IT Parks, and Business Parks": {},
+        "Other C&I Customers": {}
+      },
+      "Independent Power Producers (IPPs) / Renewable Developers": {
+        "Open Access Power Developers": {},
+        "Group Captive Power Developers": {},
+        "C&I-Focused Renewable Developers": {},
+        "Hybrid / Firm Power Developers": {},
+        "Other Renewable Developers": {}
+      },
+      "PSU / Government / Public Infrastructure": {
+        "Central Public Sector Undertakings (PSUs)": {},
+        "State PSUs / State-Owned Utilities / Industrial Entities": {},
+        "Public Transit Infrastructure (Railway/Metro, etc.)": {},
+        "Defense / Strategic Establishments": {},
+        "Water, Irrigation, and Municipal Utility Bodies": {},
+        "Other Public Infrastructure Entities": {}
+      }
+    }
+  },
+  "Meghalaya": {
+    "By Project Type": {
+      "Off-Site Solar EPC": {
+        "Open Access Solar Projects": {},
+        "Group Captive Solar Projects": {},
+        "Third-Party PPA / RESCO Solar Projects": {},
+        "Virtual PPA / Contracted Renewable Power Solutions": {}
+      },
+      "On-Site Solar EPC": {
+        "Captive Ground-Mounted Solar Systems": {},
+        "Solar Carport / Canopy Installations": {}
+      }
+    },
+    "By Solution Configuration": {
+      "Solar-only EPC": {},
+      "Solar + Storage EPC": {},
+      "Solar Hybrid EPC": {}
+    },
+    "By Ownership & Commercial Model": {
+      "Customer-Owned Capex Model": {},
+      "Developer-Owned Opex / PPA Model": {},
+      "Group Captive / SPV Participation Model": {},
+      "Joint Venture / Co-investment Model": {}
+    },
+    "By Project Scale": {
+      "Small-Scale Projects (Up to 500 kW)": {},
+      "Medium-Scale Projects (500 kW to 2 MW)": {},
+      "Large-Scale Projects (2 MW to 10 MW)": {},
+      "Very Large Projects (Above 10 MW)": {}
+    },
+    "By End-Use / Customer Segment": {
+      "Commercial & Industrial (C&I)": {
+        "Steel": {},
+        "Foundry & Forging": {},
+        "Non-Steel Metal Processing and Fabrication": {},
+        "Cement and Building Materials": {},
+        "Automotive and Auto Components": {},
+        "Chemicals and Petrochemicals": {},
+        "Pharmaceuticals and Life Sciences": {},
+        "Food and Beverage Processing": {},
+        "Data Centers": {},
+        "Warehousing, Logistics, and Cold Chain": {},
+        "Commercial Real Estate, IT Parks, and Business Parks": {},
+        "Other C&I Customers": {}
+      },
+      "Independent Power Producers (IPPs) / Renewable Developers": {
+        "Open Access Power Developers": {},
+        "Group Captive Power Developers": {},
+        "C&I-Focused Renewable Developers": {},
+        "Hybrid / Firm Power Developers": {},
+        "Other Renewable Developers": {}
+      },
+      "PSU / Government / Public Infrastructure": {
+        "Central Public Sector Undertakings (PSUs)": {},
+        "State PSUs / State-Owned Utilities / Industrial Entities": {},
+        "Public Transit Infrastructure (Railway/Metro, etc.)": {},
+        "Defense / Strategic Establishments": {},
+        "Water, Irrigation, and Municipal Utility Bodies": {},
+        "Other Public Infrastructure Entities": {}
+      }
+    }
+  },
+  "Arunachal Pradesh": {
+    "By Project Type": {
+      "Off-Site Solar EPC": {
+        "Open Access Solar Projects": {},
+        "Group Captive Solar Projects": {},
+        "Third-Party PPA / RESCO Solar Projects": {},
+        "Virtual PPA / Contracted Renewable Power Solutions": {}
+      },
+      "On-Site Solar EPC": {
+        "Captive Ground-Mounted Solar Systems": {},
+        "Solar Carport / Canopy Installations": {}
+      }
+    },
+    "By Solution Configuration": {
+      "Solar-only EPC": {},
+      "Solar + Storage EPC": {},
+      "Solar Hybrid EPC": {}
+    },
+    "By Ownership & Commercial Model": {
+      "Customer-Owned Capex Model": {},
+      "Developer-Owned Opex / PPA Model": {},
+      "Group Captive / SPV Participation Model": {},
+      "Joint Venture / Co-investment Model": {}
+    },
+    "By Project Scale": {
+      "Small-Scale Projects (Up to 500 kW)": {},
+      "Medium-Scale Projects (500 kW to 2 MW)": {},
+      "Large-Scale Projects (2 MW to 10 MW)": {},
+      "Very Large Projects (Above 10 MW)": {}
+    },
+    "By End-Use / Customer Segment": {
+      "Commercial & Industrial (C&I)": {
+        "Steel": {},
+        "Foundry & Forging": {},
+        "Non-Steel Metal Processing and Fabrication": {},
+        "Cement and Building Materials": {},
+        "Automotive and Auto Components": {},
+        "Chemicals and Petrochemicals": {},
+        "Pharmaceuticals and Life Sciences": {},
+        "Food and Beverage Processing": {},
+        "Data Centers": {},
+        "Warehousing, Logistics, and Cold Chain": {},
+        "Commercial Real Estate, IT Parks, and Business Parks": {},
+        "Other C&I Customers": {}
+      },
+      "Independent Power Producers (IPPs) / Renewable Developers": {
+        "Open Access Power Developers": {},
+        "Group Captive Power Developers": {},
+        "C&I-Focused Renewable Developers": {},
+        "Hybrid / Firm Power Developers": {},
+        "Other Renewable Developers": {}
+      },
+      "PSU / Government / Public Infrastructure": {
+        "Central Public Sector Undertakings (PSUs)": {},
+        "State PSUs / State-Owned Utilities / Industrial Entities": {},
+        "Public Transit Infrastructure (Railway/Metro, etc.)": {},
+        "Defense / Strategic Establishments": {},
+        "Water, Irrigation, and Municipal Utility Bodies": {},
+        "Other Public Infrastructure Entities": {}
+      }
+    }
+  },
+  "Rest of North-East India": {
+    "By Project Type": {
+      "Off-Site Solar EPC": {
+        "Open Access Solar Projects": {},
+        "Group Captive Solar Projects": {},
+        "Third-Party PPA / RESCO Solar Projects": {},
+        "Virtual PPA / Contracted Renewable Power Solutions": {}
+      },
+      "On-Site Solar EPC": {
+        "Captive Ground-Mounted Solar Systems": {},
+        "Solar Carport / Canopy Installations": {}
+      }
+    },
+    "By Solution Configuration": {
+      "Solar-only EPC": {},
+      "Solar + Storage EPC": {},
+      "Solar Hybrid EPC": {}
+    },
+    "By Ownership & Commercial Model": {
+      "Customer-Owned Capex Model": {},
+      "Developer-Owned Opex / PPA Model": {},
+      "Group Captive / SPV Participation Model": {},
+      "Joint Venture / Co-investment Model": {}
+    },
+    "By Project Scale": {
+      "Small-Scale Projects (Up to 500 kW)": {},
+      "Medium-Scale Projects (500 kW to 2 MW)": {},
+      "Large-Scale Projects (2 MW to 10 MW)": {},
+      "Very Large Projects (Above 10 MW)": {}
+    },
+    "By End-Use / Customer Segment": {
+      "Commercial & Industrial (C&I)": {
+        "Steel": {},
+        "Foundry & Forging": {},
+        "Non-Steel Metal Processing and Fabrication": {},
+        "Cement and Building Materials": {},
+        "Automotive and Auto Components": {},
+        "Chemicals and Petrochemicals": {},
+        "Pharmaceuticals and Life Sciences": {},
+        "Food and Beverage Processing": {},
+        "Data Centers": {},
+        "Warehousing, Logistics, and Cold Chain": {},
+        "Commercial Real Estate, IT Parks, and Business Parks": {},
+        "Other C&I Customers": {}
+      },
+      "Independent Power Producers (IPPs) / Renewable Developers": {
+        "Open Access Power Developers": {},
+        "Group Captive Power Developers": {},
+        "C&I-Focused Renewable Developers": {},
+        "Hybrid / Firm Power Developers": {},
+        "Other Renewable Developers": {}
+      },
+      "PSU / Government / Public Infrastructure": {
+        "Central Public Sector Undertakings (PSUs)": {},
+        "State PSUs / State-Owned Utilities / Industrial Entities": {},
+        "Public Transit Infrastructure (Railway/Metro, etc.)": {},
+        "Defense / Strategic Establishments": {},
+        "Water, Irrigation, and Municipal Utility Bodies": {},
+        "Other Public Infrastructure Entities": {}
       }
     }
   }

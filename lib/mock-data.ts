@@ -21,9 +21,9 @@ export function createMockData(): ComparisonData {
       forecast_year: forecastYear,
       historical_years: [startYear, startYear + 1, startYear + 2, startYear + 3, baseYear - 1],
       forecast_years: Array.from({ length: forecastYear - baseYear + 1 }, (_, i) => baseYear + i),
-      currency: 'USD',
-      value_unit: 'Million',
-      volume_unit: 'Units',
+      currency: 'INR',
+      value_unit: 'Crore',
+      volume_unit: 'MW',
       has_value: true,
       has_volume: true
     },

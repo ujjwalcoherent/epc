@@ -312,12 +312,10 @@ export function GroupedBarChart({ title, height = 400 }: GroupedBarChartProps) {
   const selectedCurrency = currency || data.metadata.currency || 'USD'
   const isINR = selectedCurrency === 'INR'
   const currencySymbol = isINR ? '₹' : '$'
-  const unitLabel = isINR ? '' : (data.metadata.value_unit || 'Million')
-  
+  const unitLabel = data.metadata.value_unit || (isINR ? 'Crore' : 'Million')
+
   const yAxisLabel = filters.dataType === 'value'
-    ? isINR 
-      ? `Market Value (${currencySymbol})`
-      : `Market Value (${selectedCurrency} ${unitLabel})`
+    ? `Market Value (${currencySymbol} ${unitLabel})`
     : `Market Volume (${data.metadata.volume_unit})`
 
   // Matrix view should use heatmap instead
@@ -345,12 +343,10 @@ export function GroupedBarChart({ title, height = 400 }: GroupedBarChartProps) {
     const selectedCurrency = currency || data.metadata.currency || 'USD'
     const isINR = selectedCurrency === 'INR'
     const currencySymbol = isINR ? '₹' : '$'
-    const unitText = isINR ? '' : (data.metadata.value_unit || 'Million')
-    
+    const unitText = data.metadata.value_unit || (isINR ? 'Crore' : 'Million')
+
     const unit = filters.dataType === 'value'
-      ? isINR 
-        ? currencySymbol
-        : `${selectedCurrency} ${unitText}`
+      ? `${currencySymbol} ${unitText}`
       : data.metadata.volume_unit
 
     if (chartData.isStacked) {

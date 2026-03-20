@@ -1283,7 +1283,7 @@ export async function processJsonDataAsync(
             return value && typeof value === 'object' && !Array.isArray(value)
           })
           regions.forEach(region => {
-            if (!regionGeographies.includes(region) && !geographies.includes(region)) {
+            if (!regionGeographies.includes(region)) {
               regionGeographies.push(region)
             }
             // Extract countries under each region (second level keys, excluding the region name itself)
@@ -1306,14 +1306,16 @@ export async function processJsonDataAsync(
       }
     }
 
-    // Add regions and countries to geographies list
+    // Add regions and countries to geographies list (avoiding duplicates)
     if (regionGeographies.length > 0) {
       console.log(`Found ${regionGeographies.length} regions from "By Region":`, regionGeographies)
-      geographies = [...geographies, ...regionGeographies]
+      const newRegions = regionGeographies.filter(r => !geographies.includes(r))
+      if (newRegions.length > 0) geographies = [...geographies, ...newRegions]
     }
     if (allCountries.length > 0) {
       console.log(`Found ${allCountries.length} countries from "By Region":`, allCountries)
-      geographies = [...geographies, ...allCountries]
+      const newCountries = allCountries.filter(c => !geographies.includes(c))
+      if (newCountries.length > 0) geographies = [...geographies, ...newCountries]
     }
 
     console.log(`Found ${geographies.length} total geographies:`, geographies)
@@ -1472,7 +1474,7 @@ export async function processJsonDataAsync(
     
     // Build metadata
     const metadata: Metadata = {
-      market_name: 'India Solar EPC Market',
+      market_name: 'Solar EPC Market',
       market_type: 'Market Analysis',
       industry: 'Healthcare & Pharmaceuticals',
       years: allYears,
@@ -1481,9 +1483,9 @@ export async function processJsonDataAsync(
       forecast_year: forecastYear,
       historical_years: allYears.filter(y => y <= historicalEndYear),
       forecast_years: allYears.filter(y => y > historicalEndYear),
-      currency: 'USD',
-      value_unit: 'Million',
-      volume_unit: 'Million Units',
+      currency: 'INR',
+      value_unit: 'Crore',
+      volume_unit: 'MW',
       has_value: valueRecords.length > 0,
       has_volume: volumeRecords.length > 0,
     }

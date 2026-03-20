@@ -1516,12 +1516,10 @@ export function D3BubbleChartIndependent({ title, height = 500 }: BubbleChartPro
   const selectedCurrency = currency || data.metadata.currency || 'USD'
   const isINR = selectedCurrency === 'INR'
   const currencySymbol = isINR ? '₹' : '$'
-  const unitText = isINR ? '' : (data.metadata.value_unit || 'Million')
-  
+  const unitText = data.metadata.value_unit || (isINR ? 'Crore' : 'Million')
+
   const unit = filters.dataType === 'value'
-    ? isINR 
-      ? currencySymbol
-      : `${selectedCurrency} ${unitText}`
+    ? `${currencySymbol} ${unitText}`
     : data.metadata.volume_unit
 
   return (
